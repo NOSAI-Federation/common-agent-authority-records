@@ -1,0 +1,14 @@
+{
+ "a2": {
+  "digest": "712147f56ce2f795039cf47d6ff44b77fb6bff87a113ba0d7d5d230c9dd31be5",
+  "status": "Granted"
+ },
+ "a4": {
+  "digest": "b3ff4fa09d095fa8111cc913fa624fe20c8f109940ea65e4e4e78e0495aedc71",
+  "status": "Granted"
+ },
+ "a2_tampered": {
+  "digest": "dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0",
+  "status": "Granted"
+ }
+}

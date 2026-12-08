@@ -1,0 +1,25 @@
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+C15-01  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-02  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-03  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-04  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-05  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-06  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-07  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-08  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-09  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-10  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-11  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-12  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-13  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-14  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-15  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-16  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-17  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-18  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-19  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-20  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+C15-21  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+C15-22  stated established                    reference established                    full result agrees  implementer 1 established                    full result agrees
+22 of 22 candidate vectors agree everywhere
+exit 0

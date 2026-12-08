@@ -1,0 +1,94 @@
+{
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ },
+ "inputs": {
+  "k": {
+   "structure": "established",
+   "artifact": "sha256:09c15145fe4391beca2f9ec41ed5fe209b9e0dd040712cb0e639b92f25e5f2ed"
+  },
+  "q": {
+   "structure": "established",
+   "artifact": "sha256:5c35f4aad35b93d290da5776161a32c8a2174b4c358737549a7097173a015d2a"
+  }
+ },
+ "artifacts": {
+  "sha256:09c15145fe4391beca2f9ec41ed5fe209b9e0dd040712cb0e639b92f25e5f2ed": {
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established",
+   "attribution": "established",
+   "existence": {
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z",
+    "sources": [
+     {
+      "observation": 1
+     }
+    ]
+   },
+   "evidence": [],
+   "assertions": {
+    "k1": {
+     "kind": "acknowledgement",
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "self_attestation": "established",
+     "provenance": {},
+     "links": [
+      {
+       "relation": "answers",
+       "target": "sha256:5c35f4aad35b93d290da5776161a32c8a2174b4c358737549a7097173a015d2a",
+       "assertion_id": "r1",
+       "reference_resolution": "established",
+       "attributed_link_claim": "established",
+       "authority_match": "not_applicable",
+       "relationship_support": "established",
+       "recipient": "unresolved:CONTEXT_INVALID",
+       "provenance": {}
+      }
+     ]
+    }
+   }
+  },
+  "sha256:5c35f4aad35b93d290da5776161a32c8a2174b4c358737549a7097173a015d2a": {
+   "inputs": [
+    "q"
+   ],
+   "integrity": "established",
+   "attribution": "established",
+   "existence": {
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z",
+    "sources": [
+     {
+      "observation": 0
+     }
+    ]
+   },
+   "evidence": [],
+   "assertions": {
+    "r1": {
+     "kind": "request",
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "self_attestation": "established",
+     "scope_extent": "total",
+     "authority_resolution": "established",
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "links": []
+    }
+   }
+  }
+ },
+ "findings": []
+}

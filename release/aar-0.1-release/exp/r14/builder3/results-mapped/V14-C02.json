@@ -1,0 +1,14 @@
+{
+  "artifacts": {},
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": null,
+  "findings": [
+    {
+      "artifacts": [],
+      "code": "CONTEXT_SHAPE_INVALID",
+      "inputs": []
+    }
+  ],
+  "inputs": {},
+  "timestamp_policy": null
+}

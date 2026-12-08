@@ -1,0 +1,89 @@
+base token: established (a refusal token_bound returns, not a raise)
+S15-084, line 84: Accuracy millis [0] with no content
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 84, empty integer)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 126, accuracy range)
+   same state and reason: line 126 refuses next
+S15-089, line 89: TSTInfo ordering BOOLEAN with content 05
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 188, BOOLEAN must be 00 or FF)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 188, BOOLEAN must be 00 or FF)
+   not reached: line 188 refuses this input first
+S15-108, line 108: genTime with 13 digits
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 198, GeneralizedTime not in DER form)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 198, GeneralizedTime not in DER form)
+   not reached: line 198 refuses this input first
+S15-111, line 111: genTime in month 13
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 204, UTCTime or GeneralizedTime is not a real calendar time)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 204, UTCTime or GeneralizedTime is not a real calendar time)
+   not reached: line 204 refuses this input first
+S15-140, line 140: TSTInfo written with outer tag [0] instead of SEQUENCE
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 140, TSTInfo outer)
+   without the check: failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)
+   same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected
+S15-142, line 142: TSTInfo without its serialNumber
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 142, TSTInfo fields)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 108, genTime form)
+   same state and reason: line 108 refuses next
+S15-146, line 146: messageImprint with a third element
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 146, messageImprint)
+   without the check: failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)
+   same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected
+S15-148, line 148: messageImprint hash algorithm that begins with NULL
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 148, hash algorithm)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 94, empty oid)
+   same state and reason: line 94 refuses next
+S15-170, line 170: tsa [0] holding two GeneralNames, neither naming the signer
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 170, tsa is not one GeneralName)
+   without the check: failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, tsa does not name the signer (RFC 3161 section 2.4.2))
+   same state and reason: a refusal token_bound returns, not a raise
+S15-170b, line 170: tsa [0] holding two GeneralNames, the first the signer's subject as a directoryName (companion, run A10)
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 170, tsa is not one GeneralName)
+   without the check: failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)
+   same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected
+      $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected
+S15-219, line 219: ContentInfo with a third element
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 219, ContentInfo fields)
+   without the check: failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)
+   same state and reason: a refusal token_bound returns, not a raise
+S15-222, line 222: SignedData wrapper [0] holding two elements
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 222, SignedData wrapper)
+   without the check: failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)
+   same state and reason: a refusal token_bound returns, not a raise
+S15-224, line 224: digestAlgorithms written as SEQUENCE instead of SET
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 224, SignedData fields)
+   without the check: failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)
+   same state and reason: a refusal token_bound returns, not a raise
+S15-228, line 228: digestAlgorithms entry that is an OBJECT IDENTIFIER, not a SEQUENCE
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 228, digestAlgorithms entry)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 64, length encoding)
+   same state and reason: line 64 refuses next
+S15-230, line 230: digestAlgorithms entry that begins with NULL
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 230, digestAlgorithms OID)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 94, empty oid)
+   same state and reason: line 94 refuses next
+S15-236, line 236: encapContentInfo with a third element
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 236, encapContentInfo)
+   without the check: failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)
+   same state and reason: a refusal token_bound returns, not a raise
+S15-247, line 247: SignerInfo without signed attributes, with unsigned attributes so it keeps six fields
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 247, signed attributes required for id-ct-TSTInfo)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 249, SignerInfo signature fields)
+   same state and reason: line 249 refuses next
+S15-249, line 249: SignerInfo signature algorithm written as a bare OBJECT IDENTIFIER
+   with the check:    failed:TIME_EVIDENCE_INVALID (line 249, SignerInfo signature fields)
+   without the check: failed:TIME_EVIDENCE_INVALID (line 64, length encoding)
+   same state and reason: line 64 refuses next
+18 probe tokens written as candidate vectors

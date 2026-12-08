@@ -1,0 +1,11 @@
+# Implementer 3, compatibility update (round 14j)
+
+Implementer 3's first session was resumed with the builder edition r3 of draft 10 and the list of text changes since its first edition. It copied its code to impl-r3, changed only the copy, and ran the copy on all 357 inputs under opaque identifiers. Its first code and results were left byte for byte unchanged, by two checks the author ran and recorded. The combined SHA-256 of its first binary and result files was 8a3e9ee4 before and after the update. All 662 entries of the manifest it shipped with its first return, SHA256SUMS.txt, which is in the round 14h research archive, still verified after the update. Both outputs are in builder3-r3/preservation-check.txt of the round 14j research archive. Run A7 checked that record against the manifest and rehashed the 315 first-return result files itself. The other manifest entries, the original source and binary, were not available to it.
+
+This run is not blind. The session read the change list, so the result shows that the changed rules can be implemented from the text. It does not show that a fresh reader would reach them unaided. The first return stays the independent evidence.
+
+`results/` holds the results renamed from opaque identifiers to vector file names. `opaque-id-map-r3.json` is the map. It was made by matching each opaque input to the corpus vector with identical binding, documents and context. Two pairs of corpus vectors share identical input and identical expected results (V14-TP04 and V14-TP34, V14-H73 and V14-H59), and implementer 3 returned identical results for both members of each pair, so the assignment within a pair cannot change the comparison.
+
+Result: 357 of 357 vectors agree and 475 of 475 key results agree. To reproduce, start at the release root and run `cd exp/s1 && python3 compare_cleanroom14.py ../r14/builder3-r3/results`, because the comparison imports files by name from exp/s1.
+
+While reading, implementer 3 found that Appendix F row R14-02 of its edition still described partial results carrying VERIFIER_RESOURCE_LIMIT, while section 14 and the result schema said a budget stop produces no result object. It followed section 14, which is the intended rule. The row was corrected in the draft. Its own notes, capability statement and twelve recorded interpretations are in the research archive.

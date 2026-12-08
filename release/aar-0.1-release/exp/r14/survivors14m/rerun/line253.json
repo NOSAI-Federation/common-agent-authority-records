@@ -1,0 +1,18 @@
+{
+"line": 253,
+"source": "if der_oid(b[dg[0][1]:dg[0][2]]) not in listed: raise DerError('SignerInfo digest algorithm missing from digestAlgorithms')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-253
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"CMS signature"
+],
+"raised": null
+}
+]
+}

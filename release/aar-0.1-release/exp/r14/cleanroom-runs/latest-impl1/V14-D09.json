@@ -1,0 +1,87 @@
+{
+ "artifacts": {
+  "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea": {
+   "assertions": {
+    "r1": {
+     "assertion_structure": "unresolved:UNSUPPORTED_ASSERTION_KIND",
+     "claimed_basis": "self",
+     "kind": "future_kind",
+     "links": [],
+     "provenance": {},
+     "self_attestation": "unresolved:UNSUPPORTED_ASSERTION_KIND"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 0
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "f"
+   ],
+   "integrity": "established"
+  },
+  "sha256:d0c3497af06ff3de5567bbc5f8c4e8b0255180e74e90216358782aa3242ae2aa": {
+   "assertions": {
+    "k1": {
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "not_applicable",
+       "provenance": {},
+       "recipient": "not_established",
+       "reference_resolution": "failed:LINK_MISMATCH",
+       "relation": "answers",
+       "relationship_support": "not_established",
+       "target": "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea"
+      }
+     ],
+     "provenance": {},
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 1
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "f": {
+   "artifact": "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea",
+   "structure": "established"
+  },
+  "k": {
+   "artifact": "sha256:d0c3497af06ff3de5567bbc5f8c4e8b0255180e74e90216358782aa3242ae2aa",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

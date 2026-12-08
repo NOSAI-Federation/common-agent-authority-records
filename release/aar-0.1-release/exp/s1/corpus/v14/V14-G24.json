@@ -1,0 +1,142 @@
+{
+ "vector": "V14-G24",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "self_attestation: unresolved attribution decides before the actor in two records",
+ "requirements": [
+  "R9-06"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"sa-dup\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"bank:w-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\"}]}}, \"signature\": \"c4186a67e4d3c8ca33aee24c1923073cba81a5b35117cdef1fc4e3429a6c67727aa6e9749c317ccebbe058ba79f839fb7f2cf44ffa7b2368842ed33bbf7d740f\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   },
+   {
+    "party_id": "dup",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "attribution"
+   ],
+   "value": "unresolved:KEY_BINDING_UNAVAILABLE"
+  },
+  {
+   "path": [
+    "@x",
+    "assertions",
+    "r1",
+    "self_attestation"
+   ],
+   "value": "unresolved:KEY_BINDING_UNAVAILABLE"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:892c7cec60905e6dca433d2f81412815db16e790e411c1479c53ef112a61f7c4"
+   }
+  },
+  "artifacts": {
+   "sha256:892c7cec60905e6dca433d2f81412815db16e790e411c1479c53ef112a61f7c4": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "established",
+    "attribution": "unresolved:KEY_BINDING_UNAVAILABLE",
+    "existence": {
+     "state": "not_established",
+     "upper_bound": null,
+     "sources": []
+    },
+    "evidence": [],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "unresolved:KEY_BINDING_UNAVAILABLE",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

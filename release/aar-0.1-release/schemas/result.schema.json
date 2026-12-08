@@ -1,0 +1,541 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:aar:0.1:result",
+ "title": "agent-authority-record/jcs-ed25519/0.1 result object (draft 5, section 8.3)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "binding",
+  "context_id",
+  "timestamp_policy",
+  "inputs",
+  "artifacts",
+  "findings"
+ ],
+ "properties": {
+  "binding": {
+   "const": "agent-authority-record/jcs-ed25519/0.1"
+  },
+  "context_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "$comment": "null only with the CONTEXT_SHAPE_INVALID finding"
+  },
+  "timestamp_policy": {
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "policy_id",
+      "version"
+     ],
+     "properties": {
+      "policy_id": {
+       "type": "string"
+      },
+      "version": {
+       "type": "string"
+      }
+     }
+    }
+   ],
+   "$comment": "null only with the CONTEXT_SHAPE_INVALID finding (section 7.1)"
+  },
+  "inputs": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "structure"
+    ],
+    "properties": {
+     "structure": {
+      "type": "string",
+      "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+     },
+     "artifact": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+     }
+    }
+   }
+  },
+  "artifacts": {
+   "type": "object",
+   "propertyNames": {
+    "type": "string",
+    "pattern": "^sha256:[0-9a-f]{64}$"
+   },
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "inputs",
+     "integrity",
+     "attribution",
+     "existence",
+     "evidence",
+     "assertions"
+    ],
+    "properties": {
+     "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      }
+     },
+     "integrity": {
+      "type": "string",
+      "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+     },
+     "attribution": {
+      "type": "string",
+      "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+     },
+     "existence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "state",
+       "upper_bound",
+       "sources"
+      ],
+      "properties": {
+       "state": {
+        "type": "string",
+        "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+       },
+       "upper_bound": {
+        "oneOf": [
+         {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "sources": {
+        "type": "array",
+        "items": {
+         "oneOf": [
+          {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "input",
+            "index"
+           ],
+           "properties": {
+            "input": {
+             "type": "string"
+            },
+            "index": {
+             "type": "integer",
+             "minimum": 0
+            }
+           }
+          },
+          {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "observation"
+           ],
+           "properties": {
+            "observation": {
+             "type": "integer",
+             "minimum": 0
+            }
+           }
+          }
+         ]
+        }
+       }
+      },
+      "oneOf": [
+       {
+        "properties": {
+         "state": {
+          "const": "established"
+         },
+         "upper_bound": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+         },
+         "sources": {
+          "minItems": 1
+         }
+        }
+       },
+       {
+        "properties": {
+         "state": {
+          "not": {
+           "const": "established"
+          }
+         },
+         "upper_bound": {
+          "type": "null"
+         },
+         "sources": {
+          "maxItems": 0
+         }
+        }
+       }
+      ]
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "input",
+        "index",
+        "type",
+        "state",
+        "provenance"
+       ],
+       "properties": {
+        "input": {
+         "type": "string"
+        },
+        "index": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "type": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "provenance": {
+         "oneOf": [
+          {
+           "type": "object",
+           "maxProperties": 0
+          },
+          {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "policy_id",
+            "version",
+            "entry",
+            "signer_certificate_sha256",
+            "policy_oid"
+           ],
+           "properties": {
+            "policy_id": {
+             "type": "string"
+            },
+            "version": {
+             "type": "string"
+            },
+            "entry": {
+             "type": "integer",
+             "minimum": 0
+            },
+            "signer_certificate_sha256": {
+             "type": "string",
+             "pattern": "^[0-9a-f]{64}$"
+            },
+            "policy_oid": {
+             "type": "string"
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     },
+     "assertions": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "kind",
+        "assertion_structure",
+        "claimed_basis",
+        "self_attestation",
+        "provenance",
+        "links"
+       ],
+       "properties": {
+        "kind": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "assertion_structure": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "claimed_basis": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "self_attestation": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "scope_extent": {
+         "enum": [
+          "total",
+          "partial",
+          "unknown"
+         ]
+        },
+        "authority_resolution": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "action_authority_link": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "question_relevance": {
+         "type": "string",
+         "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+        },
+        "unknown_fields": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "type": "string"
+         }
+        },
+        "provenance": {
+         "type": "object",
+         "additionalProperties": false,
+         "properties": {
+          "scope_extent": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "derived"
+           ],
+           "properties": {
+            "derived": {
+             "const": true
+            }
+           }
+          },
+          "authority_resolution": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "source",
+            "statements"
+           ],
+           "properties": {
+            "source": {
+             "enum": [
+              "written",
+              "statements",
+              "written_and_statements"
+             ]
+            },
+            "statements": {
+             "type": "array",
+             "items": {
+              "type": "integer",
+              "minimum": 0
+             }
+            }
+           }
+          },
+          "action_authority_link": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "statements"
+           ],
+           "properties": {
+            "statements": {
+             "type": "array",
+             "items": {
+              "type": "integer",
+              "minimum": 0
+             }
+            }
+           }
+          },
+          "question_relevance": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "links"
+           ],
+           "properties": {
+            "links": {
+             "type": "array",
+             "items": {
+              "type": "integer",
+              "minimum": 0
+             }
+            }
+           }
+          }
+         }
+        },
+        "links": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+           "relation",
+           "assertion_id",
+           "reference_resolution",
+           "attributed_link_claim",
+           "authority_match",
+           "relationship_support",
+           "provenance"
+          ],
+          "properties": {
+           "relation": {
+            "enum": [
+             "answers",
+             "applies",
+             "notifies_about"
+            ]
+           },
+           "assertion_id": {
+            "type": "string"
+           },
+           "target": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+           },
+           "reference_resolution": {
+            "type": "string",
+            "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+           },
+           "attributed_link_claim": {
+            "type": "string",
+            "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+           },
+           "authority_match": {
+            "type": "string",
+            "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+           },
+           "relationship_support": {
+            "type": "string",
+            "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+           },
+           "recipient": {
+            "type": "string",
+            "pattern": "^(established|not_established|not_applicable|(failed|unresolved):(MALFORMED_ARTIFACT|UNSUPPORTED_BINDING|PROHIBITED_ALGORITHM|UNSUPPORTED_ASSERTION_KIND|STRUCTURE_INVALID_FOR_KIND|INVALID_VERIFICATION_KEY|INVALID_SIGNATURE|ATTRIBUTION_FAILED|KEY_BINDING_UNAVAILABLE|ISSUER_IDENTITY_UNRESOLVED|KEY_VALIDITY_UNRESOLVED|BASIS_CONTRADICTED|ACTOR_IDENTITY_UNRESOLVED|TIME_EVIDENCE_UNBOUND|TIME_EVIDENCE_INVALID|UNSUPPORTED_EVIDENCE_MECHANISM|TIME_EVIDENCE_TRUST_UNAVAILABLE|WITHDRAWAL_STATUS_UNRESOLVED|OUT_OF_FAMILY_ASSERTION|LINK_MISMATCH|LINK_TARGET_UNAVAILABLE|RECIPIENT_MISMATCH|RECIPIENT_UNRESOLVED|SUBJECT_OR_AUTHORITY_MISMATCH|NAMESPACE_MISMATCH|CONTEXT_CONFLICT|CONTEXT_INVALID|TIME_ACCURACY_UNAVAILABLE|AUTHORITY_VIA_ACTION_UNRESOLVED|AUTHORITY_EQUIVALENCE_UNRESOLVED|AUTHORITY_UNSTATED|INSTANCE_UNRESOLVED))$"
+           },
+           "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+             "recipient": {
+              "oneOf": [
+               {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                 "basis"
+                ],
+                "properties": {
+                 "basis": {
+                  "const": "issuer"
+                 }
+                }
+               },
+               {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                 "basis",
+                 "rows"
+                ],
+                "properties": {
+                 "basis": {
+                  "enum": [
+                   "representation",
+                   "representation_complete"
+                  ]
+                 },
+                 "rows": {
+                  "type": "array",
+                  "items": {
+                   "type": "integer",
+                   "minimum": 0
+                  }
+                 }
+                }
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "findings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "artifacts",
+     "inputs"
+    ],
+    "properties": {
+     "code": {
+      "enum": [
+       "DUPLICATE_ARTIFACT",
+       "INPUT_LIMIT_EXCEEDED",
+       "CONTEXT_SHAPE_INVALID"
+      ]
+     },
+     "artifacts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^sha256:[0-9a-f]{64}$"
+      }
+     },
+     "inputs": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "$comment": "Not expressible here, checked by running the vectors: which keys are present depends on assertion_structure, kind, the context and the link (section 8.4); which state each reason code has and which codes a 0.1 verifier produces (Appendix D, run_corpus14.py registry check); ordering rules of section 8.5."
+}

@@ -1,0 +1,114 @@
+{
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ },
+ "inputs": {
+  "k": {
+   "structure": "established",
+   "artifact": "sha256:1cf88036d6b543d163311996e40b226e17949bd1be2915e507365329328062d4"
+  },
+  "q": {
+   "structure": "established",
+   "artifact": "sha256:721fe9bd7c17e781d9e571d1367ff83af0b6e864d2a23f2c08f233d1f82e6a59"
+  }
+ },
+ "artifacts": {
+  "sha256:1cf88036d6b543d163311996e40b226e17949bd1be2915e507365329328062d4": {
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established",
+   "attribution": "established",
+   "existence": {
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z",
+    "sources": [
+     {
+      "observation": 1
+     }
+    ]
+   },
+   "evidence": [],
+   "assertions": {
+    "k1": {
+     "kind": "acknowledgement",
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "self_attestation": "established",
+     "authority_resolution": "established",
+     "question_relevance": "unresolved:CONTEXT_INVALID",
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "links": [
+      {
+       "relation": "answers",
+       "target": "sha256:721fe9bd7c17e781d9e571d1367ff83af0b6e864d2a23f2c08f233d1f82e6a59",
+       "assertion_id": "r1",
+       "reference_resolution": "established",
+       "attributed_link_claim": "established",
+       "authority_match": "established",
+       "relationship_support": "established",
+       "recipient": "established",
+       "provenance": {
+        "recipient": {
+         "basis": "issuer"
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  "sha256:721fe9bd7c17e781d9e571d1367ff83af0b6e864d2a23f2c08f233d1f82e6a59": {
+   "inputs": [
+    "q"
+   ],
+   "integrity": "established",
+   "attribution": "established",
+   "existence": {
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z",
+    "sources": [
+     {
+      "observation": 0
+     }
+    ]
+   },
+   "evidence": [],
+   "assertions": {
+    "r1": {
+     "kind": "request",
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "self_attestation": "established",
+     "scope_extent": "total",
+     "authority_resolution": "established",
+     "action_authority_link": "established",
+     "question_relevance": "unresolved:CONTEXT_INVALID",
+     "provenance": {
+      "authority_resolution": {
+       "source": "statements",
+       "statements": [
+        0
+       ]
+      },
+      "action_authority_link": {
+       "statements": [
+        0
+       ]
+      }
+     },
+     "links": []
+    }
+   }
+  }
+ },
+ "findings": []
+}

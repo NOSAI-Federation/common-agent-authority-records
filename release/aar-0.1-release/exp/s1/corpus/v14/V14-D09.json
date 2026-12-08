@@ -1,0 +1,206 @@
+{
+ "vector": "V14-D09",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "an acknowledgement answering an assertion of an unsupported kind",
+ "requirements": [
+  "R13-14",
+  "R13-03"
+ ],
+ "documents": {
+  "f": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"future\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"r1\", \"kind\": \"future_kind\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"foo\": \"bar\"}]}}, \"signature\": \"7052a5faa01182b446a37816eb75d13a1b67d39713b22c04e769ed642f897e89f39e6d69b200f368c20e027019934c5865a677c6a63333f2173159826e441e0c\"}, \"evidence\": []}",
+  "k": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"kfk\", \"record_issuer\": \"provider:p-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"k1\", \"kind\": \"acknowledgement\", \"actor\": \"provider:p-1\", \"basis\": \"self\", \"related\": [{\"relation\": \"answers\", \"target\": \"sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea\", \"assertion_id\": \"r1\"}]}]}}, \"signature\": \"017ddc079dc54f656de1438efd3dfc4fae20339107e02ec24384703dcf40c92f0b4e0b2fde2c61ff890e295b0745b50395e0461f3cb1f13aeecb9bf673b0ff08\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [
+   {
+    "artifact_digest": "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea",
+    "observed_at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "artifact_digest": "sha256:d0c3497af06ff3de5567bbc5f8c4e8b0255180e74e90216358782aa3242ae2aa",
+    "observed_at": "2026-12-05T11:00:00Z"
+   }
+  ],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@k",
+    "assertions",
+    "k1",
+    "links",
+    0,
+    "reference_resolution"
+   ],
+   "value": "failed:LINK_MISMATCH"
+  },
+  {
+   "path": [
+    "@f",
+    "assertions",
+    "r1",
+    "assertion_structure"
+   ],
+   "value": "unresolved:UNSUPPORTED_ASSERTION_KIND"
+  },
+  {
+   "path": [
+    "@f",
+    "assertions",
+    "r1",
+    "links"
+   ],
+   "value": []
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "f": {
+    "structure": "established",
+    "artifact": "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea"
+   },
+   "k": {
+    "structure": "established",
+    "artifact": "sha256:d0c3497af06ff3de5567bbc5f8c4e8b0255180e74e90216358782aa3242ae2aa"
+   }
+  },
+  "artifacts": {
+   "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea": {
+    "inputs": [
+     "f"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 0
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "unresolved:UNSUPPORTED_ASSERTION_KIND",
+      "self_attestation": "unresolved:UNSUPPORTED_ASSERTION_KIND",
+      "kind": "future_kind",
+      "claimed_basis": "self",
+      "provenance": {},
+      "links": []
+     }
+    }
+   },
+   "sha256:d0c3497af06ff3de5567bbc5f8c4e8b0255180e74e90216358782aa3242ae2aa": {
+    "inputs": [
+     "k"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 1
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "k1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "acknowledgement",
+      "claimed_basis": "self",
+      "provenance": {},
+      "links": [
+       {
+        "relation": "answers",
+        "assertion_id": "r1",
+        "target": "sha256:59d54e4175628cbf4f799a526da6081065b6f570c511d5cea4ffdc5140d5c2ea",
+        "reference_resolution": "failed:LINK_MISMATCH",
+        "attributed_link_claim": "established",
+        "authority_match": "not_applicable",
+        "relationship_support": "not_established",
+        "recipient": "not_established",
+        "provenance": {}
+       }
+      ]
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

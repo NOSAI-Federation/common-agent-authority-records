@@ -1,0 +1,253 @@
+{
+ "key_valid_until": "2026-12-05T23:39:11Z",
+ "policy": "freetsa signer pinned by DER SHA-256, policy 1.2.3.4.1, floor 60 s, absent accuracy 60 s, no resolution allowance",
+ "results": {
+  "S2-01 provider token, request inherits through the acknowledgement": {
+   "a1": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "digest_commitment",
+     "anchor": "rfc3161",
+     "path": [
+      "712147f56ce2",
+      "4c68a2c052b7"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "direct",
+     "anchor": "rfc3161",
+     "path": [
+      "712147f56ce2"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-02 no time evidence anywhere": {
+   "a1": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a2": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-03 bank token only, request reached through notification then request": {
+   "a1": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "digest_commitment",
+     "anchor": "rfc3161",
+     "path": [
+      "b3ff4fa09d09",
+      "5b74db300017",
+      "4c68a2c052b7"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "digest_commitment",
+     "anchor": "rfc3161",
+     "path": [
+      "b3ff4fa09d09",
+      "5b74db300017",
+      "712147f56ce2"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "digest_commitment",
+     "anchor": "rfc3161",
+     "path": [
+      "b3ff4fa09d09",
+      "5b74db300017"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a4": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "direct",
+     "anchor": "rfc3161",
+     "path": [
+      "b3ff4fa09d09"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-04 token over a tampered provider record that still commits to the request": {
+   "a1": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "digest_commitment",
+     "anchor": "rfc3161",
+     "path": [
+      "dfaea512fb16",
+      "4c68a2c052b7"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "direct",
+     "anchor": "rfc3161",
+     "path": [
+      "dfaea512fb16"
+     ]
+    },
+    "integrity": "failed:INVALID_SIGNATURE",
+    "attribution": "not_established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-05 request observed, provider record does not inherit backwards": {
+   "a1": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:24:11Z",
+    "derivation": {
+     "method": "direct",
+     "anchor": "trusted_observation",
+     "path": [
+      "4c68a2c052b7"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a3": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-06 changed request bytes, nothing commits to them": {
+   "a1": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "failed:INVALID_SIGNATURE",
+    "attribution": "not_established"
+   },
+   "a2": {
+    "existence": "established",
+    "upper_bound": "2026-12-05T23:30:11Z",
+    "derivation": {
+     "method": "direct",
+     "anchor": "rfc3161",
+     "path": [
+      "712147f56ce2"
+     ]
+    },
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "upper_bound": null,
+    "derivation": null,
+    "integrity": "established",
+    "attribution": "established"
+   }
+  }
+ }
+}

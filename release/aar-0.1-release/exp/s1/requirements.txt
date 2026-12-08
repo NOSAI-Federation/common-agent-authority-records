@@ -1,0 +1,7 @@
+# Python packages the reference harness needs. Every one is required: run_all.sh stops and names any that is missing.
+# Versions are the ones the author tested with. Earlier minor versions may work and are not tested.
+cryptography>=50.0
+jsonschema>=4.18
+PyNaCl>=1.5
+asn1crypto>=1.5
+pyasn1>=0.6

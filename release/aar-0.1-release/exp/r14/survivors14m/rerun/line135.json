@@ -1,0 +1,45 @@
+{
+"line": 135,
+"source": "raise DerError('unrecognized critical extension ' + der_oid(b[f[0][1]:f[0][2]]))",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-135,
+136
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"extension fields"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-135,
+136
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"extension fields"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-135,
+136
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"extension fields"
+],
+"raised": null
+}
+]
+}

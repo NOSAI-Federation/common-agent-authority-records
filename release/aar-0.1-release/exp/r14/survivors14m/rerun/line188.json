@@ -1,0 +1,19 @@
+{
+"line": 188,
+"source": "if t == 0x01 and b[cs:ce] not in (b'\\x00', b'\\xff'): raise DerError('BOOLEAN must be 00 or FF')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-188,
+89
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"DER boolean"
+],
+"raised": null
+}
+]
+}

@@ -1,0 +1,217 @@
+{
+ "vector": "V14-U20",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "both ends unresolved for different reasons: the source reason",
+ "requirements": [
+  "R13-06"
+ ],
+ "documents": {
+  "q": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-x\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\", \"action_ref\": {\"namespace\": \"a\", \"value\": \"conflicted\"}}]}}, \"signature\": \"e32b6ee9eecc790ebc790da8dfaaa830d1324965fc6b306f81bbb273c0662e16209dc711858aed086076e6a0628951c59c9925ed1b6dd55e725fbe8719a90108\"}, \"evidence\": []}",
+  "k": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-ack\", \"record_issuer\": \"provider:p-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"action_ref\": {\"namespace\": \"a\", \"value\": \"unmapped\"}, \"assertion_id\": \"k1\", \"kind\": \"acknowledgement\", \"actor\": \"provider:p-1\", \"basis\": \"self\", \"related\": [{\"relation\": \"answers\", \"target\": \"sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce\", \"assertion_id\": \"r1\"}]}]}}, \"signature\": \"11278f46af198ce491a1cf5b04ce7c5f3ff98df1c14195ba36bddba2e67add8a7ecdfdeb65cb425ba200c334ba2487be24c4391a50863d8cd0f3b8ac7e30cf07\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [
+   {
+    "artifact_digest": "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce",
+    "observed_at": "2026-12-05T11:00:00Z"
+   },
+   {
+    "artifact_digest": "sha256:d9588f9f48b170defcdde359a61d660c52dbb12977178bf4982babbcb6fa6ff2",
+    "observed_at": "2026-12-05T11:00:00Z"
+   }
+  ],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [
+   {
+    "action_ref": {
+     "namespace": "a",
+     "value": "conflicted"
+    },
+    "authority_ref": {
+     "namespace": "https://provider.example/grants",
+     "value": "g-77"
+    }
+   },
+   {
+    "action_ref": {
+     "namespace": "a",
+     "value": "conflicted"
+    },
+    "authority_ref": {
+     "namespace": "https://provider.example/grants",
+     "value": "g-99"
+    }
+   }
+  ],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@k",
+    "assertions",
+    "k1",
+    "links",
+    0,
+    "authority_match"
+   ],
+   "value": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "k": {
+    "structure": "established",
+    "artifact": "sha256:d9588f9f48b170defcdde359a61d660c52dbb12977178bf4982babbcb6fa6ff2"
+   },
+   "q": {
+    "structure": "established",
+    "artifact": "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce"
+   }
+  },
+  "artifacts": {
+   "sha256:d9588f9f48b170defcdde359a61d660c52dbb12977178bf4982babbcb6fa6ff2": {
+    "inputs": [
+     "k"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 1
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "k1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "acknowledgement",
+      "claimed_basis": "self",
+      "authority_resolution": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+      "action_authority_link": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+      "provenance": {},
+      "links": [
+       {
+        "relation": "answers",
+        "assertion_id": "r1",
+        "target": "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce",
+        "reference_resolution": "established",
+        "attributed_link_claim": "established",
+        "authority_match": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+        "relationship_support": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+        "recipient": "established",
+        "provenance": {
+         "recipient": {
+          "basis": "issuer"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce": {
+    "inputs": [
+     "q"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 0
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "unresolved:CONTEXT_CONFLICT",
+      "action_authority_link": "unresolved:CONTEXT_CONFLICT",
+      "provenance": {},
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

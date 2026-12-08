@@ -1,0 +1,19 @@
+{
+"line": 131,
+"source": "if t != 0x30: raise DerError('extension')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-131,
+57
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"truncated"
+],
+"raised": null
+}
+]
+}

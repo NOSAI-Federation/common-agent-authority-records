@@ -1,0 +1,487 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:aar:0.1:context",
+ "title": "agent-authority-record/jcs-ed25519/0.1 verifier context (section 7)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "context_id",
+  "evaluation_time",
+  "party_records",
+  "key_bindings",
+  "observations",
+  "representation",
+  "representation_complete",
+  "authority_statements",
+  "action_authority_statements",
+  "timestamp_policy"
+ ],
+ "properties": {
+  "context_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "evaluation_time": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+  },
+  "verification_question": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "authority_ref"
+   ],
+   "properties": {
+    "authority_ref": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "namespace",
+      "value"
+     ],
+     "properties": {
+      "namespace": {
+       "type": "string",
+       "minLength": 1
+      },
+      "value": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "authority_instance": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "namespace",
+      "value"
+     ],
+     "properties": {
+      "namespace": {
+       "type": "string",
+       "minLength": 1
+      },
+      "value": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "instance_required": {
+     "type": "boolean"
+    }
+   }
+  },
+  "party_records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "party_id",
+     "identifiers"
+    ],
+    "properties": {
+     "party_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "identifiers": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "key_bindings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "key",
+     "party",
+     "valid_from",
+     "valid_until"
+    ],
+    "properties": {
+     "key": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "not": {
+       "pattern": "[^0-9a-f]"
+      }
+     },
+     "party": {
+      "type": "string",
+      "minLength": 1
+     },
+     "valid_from": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "valid_until": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "observations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "artifact_digest",
+     "observed_at"
+    ],
+    "properties": {
+     "artifact_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+     },
+     "observed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+     }
+    }
+   }
+  },
+  "representation": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "representative",
+     "principal",
+     "kinds",
+     "valid_from",
+     "valid_until"
+    ],
+    "properties": {
+     "representative": {
+      "type": "string",
+      "minLength": 1
+     },
+     "principal": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kinds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "enum": [
+        "request",
+        "declaration",
+        "acknowledgement",
+        "application_report",
+        "notification"
+       ]
+      }
+     },
+     "valid_from": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "valid_until": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "representation_complete": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "principal",
+     "kinds",
+     "valid_from",
+     "valid_until"
+    ],
+    "properties": {
+     "principal": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kinds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "enum": [
+        "request",
+        "declaration",
+        "acknowledgement",
+        "application_report",
+        "notification"
+       ]
+      }
+     },
+     "valid_from": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "valid_until": {
+      "oneOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "authority_statements": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "minProperties": 1,
+    "maxProperties": 1,
+    "additionalProperties": false,
+    "properties": {
+     "same_authority": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "namespace",
+        "value"
+       ],
+       "properties": {
+        "namespace": {
+         "type": "string",
+         "minLength": 1
+        },
+        "value": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     },
+     "same_instance": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "namespace",
+        "value"
+       ],
+       "properties": {
+        "namespace": {
+         "type": "string",
+         "minLength": 1
+        },
+        "value": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "action_authority_statements": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "action_ref",
+     "authority_ref"
+    ],
+    "properties": {
+     "action_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "namespace",
+       "value"
+      ],
+      "properties": {
+       "namespace": {
+        "type": "string",
+        "minLength": 1
+       },
+       "value": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "authority_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "namespace",
+       "value"
+      ],
+      "properties": {
+       "namespace": {
+        "type": "string",
+        "minLength": 1
+       },
+       "value": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "authority_instance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "namespace",
+       "value"
+      ],
+      "properties": {
+       "namespace": {
+        "type": "string",
+        "minLength": 1
+       },
+       "value": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     }
+    }
+   }
+  },
+  "timestamp_policy": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "policy_id",
+    "version",
+    "entries"
+   ],
+   "properties": {
+    "policy_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "version": {
+     "type": "string",
+     "minLength": 1
+    },
+    "entries": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "signer_certificate",
+       "trust_anchors",
+       "policy_oid",
+       "floor_ns",
+       "absent_accuracy_ns",
+       "compromised_at"
+      ],
+      "properties": {
+       "signer_certificate": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+       },
+       "trust_anchors": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "type": "string",
+         "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+        }
+       },
+       "policy_oid": {
+        "type": "string",
+        "pattern": "^[0-2](\\.(0|[1-9][0-9]*))+$"
+       },
+       "floor_ns": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "absent_accuracy_ns": {
+        "oneOf": [
+         {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "compromised_at": {
+        "oneOf": [
+         {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "$comment": "Not expressible here and checked by the verifier (section 7.2): parties named in bindings and rows exist, intervals end after they start, no identifier in two records, no conflicting key bindings or statements, a question with instance_required names an instance, certificates decode to one DER certificate."
+}

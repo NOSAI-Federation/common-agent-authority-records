@@ -1,0 +1,19 @@
+{
+"line": 238,
+"source": "if len(oc) != 1 or oc[0][0] != 0x04: raise DerError('eContent')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-238,
+187
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"constructed string encoding"
+],
+"raised": null
+}
+]
+}

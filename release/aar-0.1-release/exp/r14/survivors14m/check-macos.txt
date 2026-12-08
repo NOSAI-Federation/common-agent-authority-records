@@ -1,0 +1,20 @@
+OpenSSL 4.1.0 23 Oct 2026 (Library: OpenSSL 4.1.0 23 Oct 2026)
+S15-084  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-089  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-108  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-111  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-140  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-142  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-146  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-148  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-170  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 established                    FULL RESULT DIFFERS: $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected; $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected
+S15-170b  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 established                    FULL RESULT DIFFERS: $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected; $.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected
+S15-219  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-222  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-224  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-228  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-230  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-236  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-247  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+S15-249  stated failed:TIME_EVIDENCE_INVALID   reference failed:TIME_EVIDENCE_INVALID   full result agrees  implementer 1 failed:TIME_EVIDENCE_INVALID   full result agrees
+16 of 18 candidate vectors agree everywhere

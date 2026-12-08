@@ -1,0 +1,37 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:aar:0.1:blind",
+ "title": "agent-authority-record/jcs-ed25519/0.1 blind input (section 16.1)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "vector",
+  "binding",
+  "description",
+  "documents",
+  "context"
+ ],
+ "properties": {
+  "vector": {
+   "type": "string",
+   "pattern": "^(V[0-9]+-[A-Z]{1,2}[0-9]{2}|X[0-9]{3,})$",
+   "description": "a corpus vector identifier, or an opaque identifier (X followed by digits) when the package hides which corpus case an input is"
+  },
+  "binding": {
+   "const": "agent-authority-record/jcs-ed25519/0.1"
+  },
+  "description": {
+   "type": "string"
+  },
+  "documents": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "context": {
+   "type": "object",
+   "$comment": "Not a $ref to the context schema: vectors that test CONTEXT_INVALID carry contexts that break it. validate_schemas14.py checks that every context failing the context schema belongs to a vector expecting CONTEXT_INVALID."
+  }
+ }
+}

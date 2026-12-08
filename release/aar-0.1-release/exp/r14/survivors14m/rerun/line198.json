@@ -1,0 +1,19 @@
+{
+"line": 198,
+"source": "if t == 0x18 and not re.fullmatch(rb'[0-9]{14}(\\.[0-9]*[1-9])?Z', b[cs:ce]): raise DerError('GeneralizedTime not in DER form')   # X.690 11.7",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-198,
+108
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"genTime form"
+],
+"raised": null
+}
+]
+}

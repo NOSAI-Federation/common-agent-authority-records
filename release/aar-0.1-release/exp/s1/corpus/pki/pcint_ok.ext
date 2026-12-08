@@ -1,0 +1,4 @@
+basicConstraints=critical,CA:TRUE
+keyUsage=critical,keyCertSign,cRLSign
+policyConstraints=critical,requireExplicitPolicy:0
+certificatePolicies=1.2.3.4.5

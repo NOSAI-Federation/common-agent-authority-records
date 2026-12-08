@@ -1,0 +1,93 @@
+{
+ "artifacts": {
+  "sha256:0141dde9ff53ae3eec1bc7cfb4b40925262189169fb9991db450468c65340dc2": {
+   "assertions": {
+    "r1": {
+     "assertion_structure": "failed:STRUCTURE_INVALID_FOR_KIND",
+     "claimed_basis": "self",
+     "kind": "request",
+     "links": [],
+     "provenance": {},
+     "self_attestation": "not_established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 0
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "q"
+   ],
+   "integrity": "established"
+  },
+  "sha256:1932878b0abe2c81e0522243fd8b84786d26894f84395b6909b4c4cbd27bc6a0": {
+   "assertions": {
+    "k1": {
+     "assertion_structure": "established",
+     "authority_resolution": "established",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "established",
+       "provenance": {},
+       "recipient": "not_established",
+       "reference_resolution": "established",
+       "relation": "answers",
+       "relationship_support": "not_established",
+       "target": "sha256:0141dde9ff53ae3eec1bc7cfb4b40925262189169fb9991db450468c65340dc2"
+      }
+     ],
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 1
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "k": {
+   "artifact": "sha256:1932878b0abe2c81e0522243fd8b84786d26894f84395b6909b4c4cbd27bc6a0",
+   "structure": "established"
+  },
+  "q": {
+   "artifact": "sha256:0141dde9ff53ae3eec1bc7cfb4b40925262189169fb9991db450468c65340dc2",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

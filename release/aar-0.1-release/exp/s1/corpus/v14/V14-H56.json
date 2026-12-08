@@ -1,0 +1,155 @@
+{
+ "vector": "V14-H56",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "no candidate signer, and a message-digest attribute with two values: invalid at step 1, not trust unavailable",
+ "requirements": [
+  "R10-33",
+  "R10-05"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-c1-0001\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:00:00Z\", \"assertions\": [{\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\", \"requested_effective_at\": \"2026-12-05T10:00:00Z\", \"event_ref\": {\"namespace\": \"https://customer-app.example/withdrawals\", \"value\": \"wd-0001\"}}]}}, \"signature\": \"eccf7002b5089a46ac8a586effccfa0df812fbca3625e4cec5f9149ca87b3a706d8cab184fb7e02e347f472f36cf062a384f3607bb5b856fdb84c84fe5951203\"}, \"evidence\": [{\"type\": \"rfc3161\", \"proof\": \"3082037506092a864886f70d010702a082036630820362020103310d300b06096086480165030402013068060b2a864886f70d0109100104a0590457305502010106042a0304013031300d0609608648016503040201050004204c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c020107180f32303236313230363032303434345a3003020101318202e2308202de0201013037301f311d301b06035504030c1441415220636f72707573207465737420726f6f7402145212554e289eac7ca0d846087ebc488935ba0a3e300b0609608648016503040201a082017e301a06092a864886f70d010903310d060b2a864886f70d0109100104301c06092a864886f70d010905310f170d3236313230363038353534335a305106092a864886f70d01090431440420c7b50dbe5f679346786827ba55a1c492f8dc8a4fbe2e777b544f4b338a0b91660420c7b50dbe5f679346786827ba55a1c492f8dc8a4fbe2e777b544f4b338a0b91663074060b2a864886f70d010910022f316530633061305f0420d264f50bc80f402a44c92fbbeb790c57ba07a5604014792f2b099467239e9874303b3023a421301f311d301b06035504030c1441415220636f72707573207465737420726f6f7402145212554e289eac7ca0d846087ebc488935ba0a3e307906092a864886f70d01090f316c306a300b060960864801650304012a300b0609608648016503040116300b0609608648016503040102300a06082a864886f70d0307300e06082a864886f70d030202020080300d06082a864886f70d0302020140300706052b0e030207300d06082a864886f70d0302020128300d06092a864886f70d010101050004820100014afd2af5488a8b534bcf938ffd8a11dad54b284f47cd15e6d9a8dabd49e777b9e37dee6bb08ef4cd0170a5f68cfd4433f0820857d130f94212c2fe3de5c22b2e949b6c029caff502941b848805c180c9566725a33f744cb3604d4e2c9cae4ac76ad75c805659a7b3d83bbdc6ec0aa862e9dbb329d3506ec262cb8ccd1db229b7fe537b04504ff923a922ac26eebc5153dbc076b5a2776f02ea120fd24e466adcf2154db7f1b6bea82cbf91d0931f72210f7cd18181e5da419547b698a985cd039273b9637009a1049145a25a0fa084514cf32bdf997b7b250173aa7300d3432f05435ebeb1c9803048d7354729ad33af849bc7e5cbf3f75d4d8dd071e31a10\"}]}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "aar-test-pki",
+   "version": "1",
+   "entries": [
+    {
+     "signer_certificate": "MIIDQzCCAiugAwIBAgIUUhJVTiierHyg2EYIfrxIiTW6CkAwDQYJKoZIhvcNAQELBQAwHzEdMBsGA1UEAwwUQUFSIGNvcnB1cyB0ZXN0IHJvb3QwHhcNMjYxMjA2MDIwMjQ0WhcNMzYxMjAzMDIwMjQ0WjAeMRwwGgYDVQQDDBNBQVIgY29ycHVzIFRTQSByc2EyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAue61v1nRJdd38p3lQAA47GvywBWPtQZcZ/je2uSt4DJdkkMmiz/3jEaEBEK73ZGScSrfT+VXcB1kdIoZytqEM9yc156fowJmuPqp8NjtNuRX3lxMVlWPI8rNMnrBKBHSFunvRbevun0EzcQ5Y3pq2N4AnPAgAVDsKQGNvofSkOGNgfVgI6ShlXW7zi5gG3uxit821ZlPtCbi/RgMki6IFs/QV9PXOELUBNlaK992GDg+6Eg85M3XohXqlKwc1J+y+MoY3Db1q94lGvAjHeKdIaAOMEKOpU2+XfCta1PBz3xXAG6bF6bYPdmACjuhnZzgX7Mu4ws6Wt9JTJ3m0bHsuwIDAQABo3gwdjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAWBgNVHSUBAf8EDDAKBggrBgEFBQcDCDAdBgNVHQ4EFgQUkoSsafsdJTofay79y0iPQVAYDpAwHwYDVR0jBBgwFoAUWiJVb8DM27vbRUUwaETlQsTBL88wDQYJKoZIhvcNAQELBQADggEBAFNqEJaXc4CaHG4cYp3VFpac9o5d5/CbEZ1C5dO1RY+x23NbTnuAqFAUlN6Hu7e7LQ2yIlrA21UrA8RLX0py69dAYZVmJhqE7zjpMn+spinBFRnWIvYQQkRTiMU4tZdsa7+ioytdqeKq9r5uEIqJqR7zakxAmklLrkUmqm2lmMwPYDXCNaZvb8XUtR+YOgMjxIkQiZ7gSEYD1Hxtr/r9i5VzUeQWmom8PmJgOUr+fn5MGls2DpxCkxv/RDbr132WS1ZQ/lNyoRQkilH/n4UxjeQaXgTluNxB6nb9GiN7MnOVCjQxVJWYgvwIm1uWxGv+0p1WY9iJ+HslJRBwBj072hU=",
+     "trust_anchors": [
+      "MIIDLzCCAhegAwIBAgIUe+MKhgiT42dDTq3eVO5BiKv39CwwDQYJKoZIhvcNAQELBQAwHzEdMBsGA1UEAwwUQUFSIGNvcnB1cyB0ZXN0IHJvb3QwHhcNMjYxMjA2MDIwMjQzWhcNMzYxMjAzMDIwMjQzWjAfMR0wGwYDVQQDDBRBQVIgY29ycHVzIHRlc3Qgcm9vdDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMgRw2Zqx3N7/qnCO/kpcIId9pCl4sKdHRKff/kcb5Yat+fzC68SKm0h+Fp5OYbDO+lndFkkxO0ouhAzAhi6OWa/vaTDDDLEcA8Aen0ibMicrLi8B+wZRsSFvMpT244JqBcbILKwaqB+MzbrVOGHka5xFtbNTvfrHUEKgQI08hpYMHyC4FUkA3OFDyd5A16BXIA6XpXjSTxKtkd4jBMVLrygoYlh+rzC7xcwJ5sQlM3C4F73bxY0N1P44zy3wt2acoVhnnpWM8evbF8ysKQxkaz0kOJgj5v5Qv5PTTimgtEtzEYQoXGf+vUTfGdweMgY3zqQI66pPBUkAA5ZAZeMt00CAwEAAaNjMGEwHQYDVR0OBBYEFFoiVW/AzNu720VFMGhE5ULEwS/PMB8GA1UdIwQYMBaAFFoiVW/AzNu720VFMGhE5ULEwS/PMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4IBAQC/hky1SpZr4NxQmdLGTd1QmScL4VOgNgMsZ8IHITj0v/2lC+dNXWURrQiQkmq9PpA/pui9sJ9VRjfx8DL0JjlAJi1CWjBaJ6+eTZHOu9Fv3Nk25d7+89tOC9sy6AAJCSRk+sLX5NbEY08UZ1EeT9IrZQ2Wt6WP26oc6RxsApcBfVNWL4iIgeqeOpEoaJkVacgbL3ebweH//UlHO5wYQmYAnLMpvzQnjsfDVmnzWKiYMxschqQrfOqP5yHLUAgwWJ3BLeihb3Po2GGiaOfaAKEf50atQIfUkpb71O2wGB6CR2mAF49MMb+o017kQQczFcKH/M7TMAa1VIHcFeZXhUtB"
+     ],
+     "policy_oid": "1.2.3.4.1",
+     "floor_ns": 1000000000,
+     "absent_accuracy_ns": null,
+     "compromised_at": null
+    }
+   ]
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "evidence",
+    0,
+    "state"
+   ],
+   "value": "failed:TIME_EVIDENCE_INVALID"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "aar-test-pki",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+   }
+  },
+  "artifacts": {
+   "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "not_established",
+     "upper_bound": null,
+     "sources": []
+    },
+    "evidence": [
+     {
+      "input": "x",
+      "index": 0,
+      "type": "rfc3161",
+      "state": "failed:TIME_EVIDENCE_INVALID",
+      "provenance": {}
+     }
+    ],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

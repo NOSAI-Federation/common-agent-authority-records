@@ -1,0 +1,18 @@
+{
+"line": 220,
+"source": "if der_oid(b[ci[0][1]:ci[0][2]]) != OID_SIGNED_DATA: raise DerError('not signedData')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-220
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"CMS signature"
+],
+"raised": null
+}
+]
+}

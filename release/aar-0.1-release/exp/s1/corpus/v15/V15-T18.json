@@ -1,0 +1,166 @@
+{
+ "vector": "V15-T18",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "a CA-issued signer listed as its own anchor begins at 06:00:00 and genTime is 06:00:00, its first second: valid (round 14m C15-18)",
+ "requirements": [
+  "R10-08",
+  "R10-17"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-c1-0001\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:00:00Z\", \"assertions\": [{\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\", \"requested_effective_at\": \"2026-12-05T10:00:00Z\", \"event_ref\": {\"namespace\": \"https://customer-app.example/withdrawals\", \"value\": \"wd-0001\"}}]}}, \"signature\": \"eccf7002b5089a46ac8a586effccfa0df812fbca3625e4cec5f9149ca87b3a706d8cab184fb7e02e347f472f36cf062a384f3607bb5b856fdb84c84fe5951203\"}, \"evidence\": [{\"type\": \"rfc3161\", \"proof\": \"3082064706092a864886f70d010702a082063830820634020103310d300b06096086480165030402013068060b2a864886f70d0109100104a0590457305502010106042a0304013031300d0609608648016503040201050004204c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c020107180f32303236313230363036303030305a3003020101a0820326308203223082020aa003020102020113300d06092a864886f70d01010b050030173115301306035504030c0c414152207631352043412032301e170d3236313230363036303030305a170d3236313230373036303030305a30183116301406035504030c0d4141522076313520545341203130820122300d06092a864886f70d01010105000382010f003082010a0282010100f58d1b3d90abf5ab5d2504e258b00d577112bf35c3dff617d169a707fa3b1984c28f77e1b40cba96052eb784a7de24114f71dcd7c2f5f26e9121094c80db0f16903c0ef2391773901ec2afff4c3632ad5642f19bfd21715eb12aadd2322d4571775bd6ca2a35158427fad92541f4e31850bf11e128c080ca9bc28d4b949d7ca633fb4fe77c53307a6d63fb4965c904d26041cac52014a4e7b70d9114005513a9461c152e4b0d39f120aa3132ed17d2ba556b41d39bf12e3e3714dd1b230be49b386b32581ce85046711ee191ad799e0d375d2b93bc6ecd3c4da1d707aec7a5bdbbcf793a7931bcd566c0580559c8d82e3547b510bc24c40e74b0ed7eded40e330203010001a3783076300c0603551d130101ff04023000300e0603551d0f0101ff040403020780301d0603551d0e04160414e367ba8c4104743628a06f3ac27652c250c50c1e301f0603551d23041830168014a095ccb37eb010191ed8175b61b4bdb67c264f9130160603551d250101ff040c300a06082b06010505070308300d06092a864886f70d01010b050003820101000dff4ab9e0b27c33ac0cb21ab67b3ba505c0a8d8d7b995fcd7a85ef1cf7eda2d637b5779d300a15f6afc7c8b4094bb412c034ec757320a03c789e782dbb2b79c2eb88254b79c690502a9711ddf9ae65e01584ed5e931b2835d32024e1e2c962d5aee4b8f12d9664aada607456bee221214feeec3fa30c1ae1806562e036bf391ae68b3a3be60c06d19841ecac6ccba9e0782c18a9b546501850c2c2e4efc5a7b53dd2472832c35ad4b88b7ec14031d4b244f2af4d5a914bac81c68218281252b4d1934b7a4f29bc783dd5aa71c52d7f5d34565d546de10ccb11b4f82ad1337c333d4a8b955274dde23e92d67f8011107cc76dd9b18b3834a796d0ba8142be8b23182028a30820286020101301c30173115301306035504030c0c414152207631352043412032020113300b0609608648016503040201a0820141301a06092a864886f70d010903310d060b2a864886f70d0109100104301c06092a864886f70d010905310f170d3236313230383030333734395a302f06092a864886f70d01090431220420879d6b1e74e6f76b40f5798c347e7ced3325b3462afd6d56e66a95a9c6aa76973059060b2a864886f70d010910022f314a3048304630440420616c9b912ef22a331078f6955e96d9ec65f02ad395c13cb70836f40100c251be3020301ba41930173115301306035504030c0c414152207631352043412032020113307906092a864886f70d01090f316c306a300b060960864801650304012a300b0609608648016503040116300b0609608648016503040102300a06082a864886f70d0307300e06082a864886f70d030202020080300d06082a864886f70d0302020140300706052b0e030207300d06082a864886f70d0302020128300d06092a864886f70d01010105000482010006af69f23c275da759cb569b86dac08d55975fb356f844d883772b17b0d9162e33c002fb1dbd4f018d4ea57ea10ef985c97030a841b19377c61492629ec13e0680bccea8c0a9712150aebb46dc536f97ede33a332cbbb4a1dd9a92d2fb7b971fdb30c54381079c540207cee7846680e8d8e74480d8075a59f311660d74253b039df1c4def57c4da10b640b35887051000f3a372a0ca98083c061121bf5c76ec527544545d8da4d00d6edf1957e9c8d2058c98b9a730c43212044ad9f1f3506182fbc90e15b323c21ad64edd0627f6f9bc0d444555c1f875bb37da450d08960dad5d2449558689d78a561fd0eca0268681b5fa7b737bbce6e8b801cad5c791326\"}]}"
+ },
+ "context": {
+  "context_id": "ctx-v15",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "v15-a",
+   "version": "1",
+   "entries": [
+    {
+     "signer_certificate": "MIIDIjCCAgqgAwIBAgIBEzANBgkqhkiG9w0BAQsFADAXMRUwEwYDVQQDDAxBQVIgdjE1IENBIDIwHhcNMjYxMjA2MDYwMDAwWhcNMjYxMjA3MDYwMDAwWjAYMRYwFAYDVQQDDA1BQVIgdjE1IFRTQSAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9Y0bPZCr9atdJQTiWLANV3ESvzXD3/YX0WmnB/o7GYTCj3fhtAy6lgUut4Sn3iQRT3Hc18L18m6RIQlMgNsPFpA8DvI5F3OQHsKv/0w2Mq1WQvGb/SFxXrEqrdIyLUVxd1vWyio1FYQn+tklQfTjGFC/EeEowIDKm8KNS5SdfKYz+0/nfFMwem1j+0llyQTSYEHKxSAUpOe3DZEUAFUTqUYcFS5LDTnxIKoxMu0X0rpVa0HTm/EuPjcU3RsjC+SbOGsyWBzoUEZxHuGRrXmeDTddK5O8bs08TaHXB67Hpb27z3k6eTG81WbAWAVZyNguNUe1ELwkxA50sO1+3tQOMwIDAQABo3gwdjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAdBgNVHQ4EFgQU42e6jEEEdDYooG86wnZSwlDFDB4wHwYDVR0jBBgwFoAUoJXMs36wEBke2BdbYbS9tnwmT5EwFgYDVR0lAQH/BAwwCgYIKwYBBQUHAwgwDQYJKoZIhvcNAQELBQADggEBAA3/SrngsnwzrAyyGrZ7O6UFwKjY17mV/NeoXvHPftotY3tXedMAoV9q/HyLQJS7QSwDTsdXMgoDx4nngtuyt5wuuIJUt5xpBQKpcR3fmuZeAVhO1ekxsoNdMgJOHiyWLVruS48S2WZKraYHRWvuIhIU/u7D+jDBrhgGVi4Da/ORrmizo75gwG0ZhB7Kxsy6ngeCwYqbVGUBhQwsLk78WntT3SRygyw1rUuIt+wUAx1LJE8q9NWpFLrIHGghgoElK00ZNLek8pvHg91apxxS1/XTRWXVRt4QzLEbT4KtEzfDM9SouVUnTd4j6S1n+AERB8x23ZsYs4NKeW0LqBQr6LI=",
+     "trust_anchors": [
+      "MIIDIjCCAgqgAwIBAgIBEzANBgkqhkiG9w0BAQsFADAXMRUwEwYDVQQDDAxBQVIgdjE1IENBIDIwHhcNMjYxMjA2MDYwMDAwWhcNMjYxMjA3MDYwMDAwWjAYMRYwFAYDVQQDDA1BQVIgdjE1IFRTQSAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9Y0bPZCr9atdJQTiWLANV3ESvzXD3/YX0WmnB/o7GYTCj3fhtAy6lgUut4Sn3iQRT3Hc18L18m6RIQlMgNsPFpA8DvI5F3OQHsKv/0w2Mq1WQvGb/SFxXrEqrdIyLUVxd1vWyio1FYQn+tklQfTjGFC/EeEowIDKm8KNS5SdfKYz+0/nfFMwem1j+0llyQTSYEHKxSAUpOe3DZEUAFUTqUYcFS5LDTnxIKoxMu0X0rpVa0HTm/EuPjcU3RsjC+SbOGsyWBzoUEZxHuGRrXmeDTddK5O8bs08TaHXB67Hpb27z3k6eTG81WbAWAVZyNguNUe1ELwkxA50sO1+3tQOMwIDAQABo3gwdjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAdBgNVHQ4EFgQU42e6jEEEdDYooG86wnZSwlDFDB4wHwYDVR0jBBgwFoAUoJXMs36wEBke2BdbYbS9tnwmT5EwFgYDVR0lAQH/BAwwCgYIKwYBBQUHAwgwDQYJKoZIhvcNAQELBQADggEBAA3/SrngsnwzrAyyGrZ7O6UFwKjY17mV/NeoXvHPftotY3tXedMAoV9q/HyLQJS7QSwDTsdXMgoDx4nngtuyt5wuuIJUt5xpBQKpcR3fmuZeAVhO1ekxsoNdMgJOHiyWLVruS48S2WZKraYHRWvuIhIU/u7D+jDBrhgGVi4Da/ORrmizo75gwG0ZhB7Kxsy6ngeCwYqbVGUBhQwsLk78WntT3SRygyw1rUuIt+wUAx1LJE8q9NWpFLrIHGghgoElK00ZNLek8pvHg91apxxS1/XTRWXVRt4QzLEbT4KtEzfDM9SouVUnTd4j6S1n+AERB8x23ZsYs4NKeW0LqBQr6LI="
+     ],
+     "policy_oid": "1.2.3.4.1",
+     "floor_ns": 1000000000,
+     "absent_accuracy_ns": null,
+     "compromised_at": null
+    }
+   ]
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "evidence",
+    0,
+    "state"
+   ],
+   "value": "established"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-v15",
+  "timestamp_policy": {
+   "policy_id": "v15-a",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+   }
+  },
+  "artifacts": {
+   "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-06T06:00:01Z",
+     "sources": [
+      {
+       "input": "x",
+       "index": 0
+      }
+     ]
+    },
+    "evidence": [
+     {
+      "input": "x",
+      "index": 0,
+      "type": "rfc3161",
+      "state": "established",
+      "provenance": {
+       "policy_id": "v15-a",
+       "version": "1",
+       "entry": 0,
+       "signer_certificate_sha256": "616c9b912ef22a331078f6955e96d9ec65f02ad395c13cb70836f40100c251be",
+       "policy_oid": "1.2.3.4.1"
+      }
+     }
+    ],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

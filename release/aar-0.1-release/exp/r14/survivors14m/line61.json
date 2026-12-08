@@ -1,0 +1,19 @@
+{
+"line": 61,
+"source": "if n == 0x80: raise DerError('indefinite length')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-61,
+66
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"non-minimal length"
+],
+"raised": null
+}
+]
+}

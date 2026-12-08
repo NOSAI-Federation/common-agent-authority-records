@@ -1,0 +1,30 @@
+{
+"line": 411,
+"source": "if a['compromised_at'] is not None and not ok_time(a['compromised_at']): raise ValueError('compromised_at must be null or an RFC 3339 time')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-411
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"expected string or bytes-like object, got 'float'"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-411
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"'NoneType' object has no attribute 'groups'"
+],
+"raised": null
+}
+]
+}

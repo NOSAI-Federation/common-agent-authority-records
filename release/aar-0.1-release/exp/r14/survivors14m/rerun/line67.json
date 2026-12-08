@@ -1,0 +1,19 @@
+{
+"line": 67,
+"source": "if j + n > limit: raise DerError('value extends past its container')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-67,
+64
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"length encoding"
+],
+"raised": null
+}
+]
+}

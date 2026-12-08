@@ -1,0 +1,15 @@
+{
+"line": 57,
+"source": "if i + 2 > limit: raise DerError('truncated')",
+"calls": [
+{
+"fn": "children",
+"seq": [
+-57,
+67
+],
+"result": null,
+"raised": "DerError: value extends past its container"
+}
+]
+}

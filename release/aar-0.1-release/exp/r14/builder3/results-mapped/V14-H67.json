@@ -1,0 +1,47 @@
+{
+  "artifacts": {
+    "sha256:c3468b9a803e66e731bd929394fa782e20636f972a5231b9f359cd937ac6280f": {
+      "assertions": {
+        "r1": {
+          "assertion_structure": "failed:STRUCTURE_INVALID_FOR_KIND",
+          "claimed_basis": "self",
+          "kind": "request",
+          "links": [],
+          "provenance": {},
+          "self_attestation": "not_established",
+          "unknown_fields": [
+            "note"
+          ]
+        }
+      },
+      "attribution": "established",
+      "evidence": [],
+      "existence": {
+        "sources": [
+          {
+            "observation": 0
+          }
+        ],
+        "state": "established",
+        "upper_bound": "2026-12-05T11:00:00Z"
+      },
+      "inputs": [
+        "x"
+      ],
+      "integrity": "established"
+    }
+  },
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "findings": [],
+  "inputs": {
+    "x": {
+      "artifact": "sha256:c3468b9a803e66e731bd929394fa782e20636f972a5231b9f359cd937ac6280f",
+      "structure": "established"
+    }
+  },
+  "timestamp_policy": {
+    "policy_id": "no-timestamps",
+    "version": "1"
+  }
+}

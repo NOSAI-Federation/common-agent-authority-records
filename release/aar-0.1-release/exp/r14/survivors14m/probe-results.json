@@ -1,0 +1,200 @@
+[
+ {
+  "vector": "S15-084",
+  "line": 84,
+  "input": "Accuracy millis [0] with no content",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 84, empty integer)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 126, accuracy range)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 126 refuses next"
+ },
+ {
+  "vector": "S15-089",
+  "line": 89,
+  "input": "TSTInfo ordering BOOLEAN with content 05",
+  "reached": false,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 188, BOOLEAN must be 00 or FF)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 188, BOOLEAN must be 00 or FF)",
+  "full_result_differences_without_check": [],
+  "class": "not reached: line 188 refuses this input first"
+ },
+ {
+  "vector": "S15-108",
+  "line": 108,
+  "input": "genTime with 13 digits",
+  "reached": false,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 198, GeneralizedTime not in DER form)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 198, GeneralizedTime not in DER form)",
+  "full_result_differences_without_check": [],
+  "class": "not reached: line 198 refuses this input first"
+ },
+ {
+  "vector": "S15-111",
+  "line": 111,
+  "input": "genTime in month 13",
+  "reached": false,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 204, UTCTime or GeneralizedTime is not a real calendar time)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 204, UTCTime or GeneralizedTime is not a real calendar time)",
+  "full_result_differences_without_check": [],
+  "class": "not reached: line 204 refuses this input first"
+ },
+ {
+  "vector": "S15-140",
+  "line": 140,
+  "input": "TSTInfo written with outer tag [0] instead of SEQUENCE",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 140, TSTInfo outer)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)",
+  "full_result_differences_without_check": [
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected"
+  ],
+  "class": "same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences"
+ },
+ {
+  "vector": "S15-142",
+  "line": 142,
+  "input": "TSTInfo without its serialNumber",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 142, TSTInfo fields)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 108, genTime form)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 108 refuses next"
+ },
+ {
+  "vector": "S15-146",
+  "line": 146,
+  "input": "messageImprint with a third element",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 146, messageImprint)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)",
+  "full_result_differences_without_check": [
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected"
+  ],
+  "class": "same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences"
+ },
+ {
+  "vector": "S15-148",
+  "line": 148,
+  "input": "messageImprint hash algorithm that begins with NULL",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 148, hash algorithm)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 94, empty oid)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 94 refuses next"
+ },
+ {
+  "vector": "S15-170",
+  "line": 170,
+  "input": "tsa [0] holding two GeneralNames, neither naming the signer",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 170, tsa is not one GeneralName)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, tsa does not name the signer (RFC 3161 section 2.4.2))",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: a refusal token_bound returns, not a raise"
+ },
+ {
+  "vector": "S15-170b",
+  "line": 170,
+  "input": "tsa [0] holding two GeneralNames, the first the signer's subject as a directoryName (companion, run A10)",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 170, tsa is not one GeneralName)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (OpenSSL at step 6, RFC 3161 verification)",
+  "full_result_differences_without_check": [
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.entry: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_id: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.policy_oid: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.signer_certificate_sha256: unexpected",
+   "$.artifacts.sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c.evidence[0].provenance.version: unexpected"
+  ],
+  "class": "same state and reason: OpenSSL refuses at step 6. FULL RESULT DIFFERS without it, 5 differences"
+ },
+ {
+  "vector": "S15-219",
+  "line": 219,
+  "input": "ContentInfo with a third element",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 219, ContentInfo fields)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: a refusal token_bound returns, not a raise"
+ },
+ {
+  "vector": "S15-222",
+  "line": 222,
+  "input": "SignedData wrapper [0] holding two elements",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 222, SignedData wrapper)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: a refusal token_bound returns, not a raise"
+ },
+ {
+  "vector": "S15-224",
+  "line": 224,
+  "input": "digestAlgorithms written as SEQUENCE instead of SET",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 224, SignedData fields)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: a refusal token_bound returns, not a raise"
+ },
+ {
+  "vector": "S15-228",
+  "line": 228,
+  "input": "digestAlgorithms entry that is an OBJECT IDENTIFIER, not a SEQUENCE",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 228, digestAlgorithms entry)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 64, length encoding)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 64 refuses next"
+ },
+ {
+  "vector": "S15-230",
+  "line": 230,
+  "input": "digestAlgorithms entry that begins with NULL",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 230, digestAlgorithms OID)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 94, empty oid)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 94 refuses next"
+ },
+ {
+  "vector": "S15-236",
+  "line": 236,
+  "input": "encapContentInfo with a third element",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 236, encapContentInfo)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (a refusal token_bound returns, not a raise, CMS signature)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: a refusal token_bound returns, not a raise"
+ },
+ {
+  "vector": "S15-247",
+  "line": 247,
+  "input": "SignerInfo without signed attributes, with unsigned attributes so it keeps six fields",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 247, signed attributes required for id-ct-TSTInfo)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 249, SignerInfo signature fields)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 249 refuses next"
+ },
+ {
+  "vector": "S15-249",
+  "line": 249,
+  "input": "SignerInfo signature algorithm written as a bare OBJECT IDENTIFIER",
+  "reached": true,
+  "with_check": "failed:TIME_EVIDENCE_INVALID (line 249, SignerInfo signature fields)",
+  "without_check": "failed:TIME_EVIDENCE_INVALID (line 64, length encoding)",
+  "full_result_differences_without_check": [],
+  "class": "same state and reason: line 64 refuses next"
+ }
+]

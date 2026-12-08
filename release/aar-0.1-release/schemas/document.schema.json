@@ -1,0 +1,109 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:aar:0.1:document",
+ "title": "agent-authority-record/jcs-ed25519/0.1 envelope with a revocation record (sections 4, 5, 11, 12)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "artifact",
+  "evidence"
+ ],
+ "properties": {
+  "artifact": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "protected",
+    "signature"
+   ],
+   "properties": {
+    "signature": {
+     "type": "string",
+     "minLength": 128,
+     "maxLength": 128,
+     "not": {
+      "pattern": "[^0-9a-f]"
+     }
+    },
+    "protected": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "binding",
+      "alg",
+      "pub",
+      "content"
+     ],
+     "properties": {
+      "binding": {
+       "const": "agent-authority-record/jcs-ed25519/0.1"
+      },
+      "alg": {
+       "const": "Ed25519"
+      },
+      "pub": {
+       "type": "string",
+       "minLength": 64,
+       "maxLength": 64,
+       "not": {
+        "pattern": "[^0-9a-f]"
+       }
+      },
+      "content": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "record_form",
+        "record_id",
+        "record_issuer",
+        "recorded_at",
+        "assertions"
+       ],
+       "properties": {
+        "record_form": {
+         "const": "revocation_record"
+        },
+        "record_id": {
+         "type": "string",
+         "minLength": 1
+        },
+        "record_issuer": {
+         "type": "string",
+         "minLength": 1
+        },
+        "recorded_at": {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-5][0-9](\\.[0-9]{1,9})?Z$"
+        },
+        "assertions": {
+         "type": "array",
+         "minItems": 1,
+         "maxItems": 256,
+         "items": {
+          "type": "object",
+          "required": [
+           "assertion_id"
+          ],
+          "properties": {
+           "assertion_id": {
+            "type": "string"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "evidence": {
+   "type": "array",
+   "maxItems": 32,
+   "items": {
+    "type": "object"
+   }
+  }
+ },
+ "$comment": "Structure only (stages 1 and 2 of section 3). Not expressible here: no JSON numbers, no duplicate keys, size and depth limits, unique assertion_id values, calendar validity. Assertion profile rules (section 12) give assertion_structure, not structure, so they are not here. Evidence entries are checked one by one in stage 3."
+}

@@ -1,0 +1,15 @@
+{
+ "artifacts": {},
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "x": {
+   "structure": "failed:MALFORMED_ARTIFACT"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

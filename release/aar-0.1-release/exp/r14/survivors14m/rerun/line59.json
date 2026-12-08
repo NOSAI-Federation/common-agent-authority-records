@@ -1,0 +1,32 @@
+{
+"line": 59,
+"source": "if tag & 0x1f == 0x1f: raise DerError('high tag number')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-59,
+67
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"value extends past its container"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-59,
+67
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"value extends past its container"
+],
+"raised": null
+}
+]
+}

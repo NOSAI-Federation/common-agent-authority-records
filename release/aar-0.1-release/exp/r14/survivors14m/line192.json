@@ -1,0 +1,46 @@
+{
+"line": 192,
+"source": "if not v or (len(v) > 1 and ((v[0] == 0 and v[1] < 0x80) or (v[0] == 0xff and v[1] >= 0x80))): raise DerError('non-minimal INTEGER')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-192,
+85
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"non-minimal integer"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-192,
+85,
+308
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"ECDSA signature value is not a DER ECDSA-Sig-Value with nothing after it"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-192,
+85
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"non-minimal integer"
+],
+"raised": null
+}
+]
+}

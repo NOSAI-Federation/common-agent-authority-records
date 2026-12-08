@@ -1,0 +1,18 @@
+{
+"line": 291,
+"source": "if len(types9) != len(set(types9)): raise DerError('an attribute type appears more than once in the signed attributes')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-291
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"CMS signature"
+],
+"raised": null
+}
+]
+}

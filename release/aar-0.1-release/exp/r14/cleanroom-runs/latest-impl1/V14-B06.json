@@ -1,0 +1,88 @@
+{
+ "artifacts": {
+  "sha256:dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0": {
+   "assertions": {
+    "ap1": {
+     "assertion_structure": "established",
+     "authority_resolution": "established",
+     "claimed_basis": "self",
+     "kind": "application_report",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "not_established",
+       "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "provenance": {},
+       "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "relation": "applies",
+       "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+      }
+     ],
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "scope_extent": "total",
+     "self_attestation": "not_established"
+    },
+    "k1": {
+     "assertion_structure": "established",
+     "authority_resolution": "established",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "not_established",
+       "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "provenance": {},
+       "recipient": "unresolved:RECIPIENT_UNRESOLVED",
+       "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "relation": "answers",
+       "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+      }
+     ],
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "self_attestation": "not_established"
+    }
+   },
+   "attribution": "not_established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 0
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "a2"
+   ],
+   "integrity": "failed:INVALID_SIGNATURE"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "a2": {
+   "artifact": "sha256:dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

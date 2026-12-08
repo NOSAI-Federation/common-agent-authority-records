@@ -1,0 +1,18 @@
+{
+"line": 189,
+"source": "if t == 0x05 and ce != cs: raise DerError('NULL with content')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-189
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"CMS signature"
+],
+"raised": null
+}
+]
+}

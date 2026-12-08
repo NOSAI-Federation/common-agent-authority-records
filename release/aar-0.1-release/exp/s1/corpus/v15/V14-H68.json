@@ -1,0 +1,153 @@
+{
+ "vector": "V14-H68",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "an action statement whose authority_instance is null",
+ "requirements": [
+  "R7-02",
+  "R12-07"
+ ],
+ "documents": {
+  "q": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-x\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\", \"action_ref\": {\"namespace\": \"https://argentum.example/actions\", \"value\": \"a-1\"}}]}}, \"signature\": \"fe946d605aa5eed2e4839410e66ea8eca18d0af09a7ea8005958da0379efa79b5de7e3706e257bc19163dc80d87f4b3bf9a3196382835e8f83bafec3fc664204\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [
+   {
+    "artifact_digest": "sha256:e4bd1d94f797ed222aba1154db85307eac76a5dc80ffdbed909137b5bce46ccc",
+    "observed_at": "2026-12-05T11:00:00Z"
+   }
+  ],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [
+   {
+    "action_ref": {
+     "namespace": "https://argentum.example/actions",
+     "value": "a-1"
+    },
+    "authority_ref": {
+     "namespace": "https://provider.example/grants",
+     "value": "g-77"
+    },
+    "authority_instance": null
+   }
+  ],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@q",
+    "assertions",
+    "r1",
+    "authority_resolution"
+   ],
+   "value": "unresolved:CONTEXT_INVALID"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "q": {
+    "structure": "established",
+    "artifact": "sha256:e4bd1d94f797ed222aba1154db85307eac76a5dc80ffdbed909137b5bce46ccc"
+   }
+  },
+  "artifacts": {
+   "sha256:e4bd1d94f797ed222aba1154db85307eac76a5dc80ffdbed909137b5bce46ccc": {
+    "inputs": [
+     "q"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 0
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "unresolved:CONTEXT_INVALID",
+      "action_authority_link": "unresolved:CONTEXT_INVALID",
+      "provenance": {},
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

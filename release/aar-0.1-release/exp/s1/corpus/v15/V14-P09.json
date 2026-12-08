@@ -1,0 +1,149 @@
+{
+ "vector": "V14-P09",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "declaration with a declared time and no effective time (argentum-core revoked_at mapping)",
+ "requirements": [
+  "R12-02"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"argentum\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"d1\", \"kind\": \"declaration\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"action_ref\": {\"namespace\": \"https://argentum.example/actions\", \"value\": \"a-1\"}, \"declared_at\": \"2026-12-05T10:00:00Z\", \"scope\": {\"extent\": \"total\"}}]}}, \"signature\": \"71a6f8bd8d4e9a0f501732b69c0ba667f7351daec01d33a5f844e19d06c972fc688f9a3ae477d7628e9ac1855563e5fe984e8349f12273b770849319ae282303\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [
+   {
+    "artifact_digest": "sha256:2ad41e8a4e742128a8c2daa5f22b614cb9991b8efd007487d6746b49671d96cd",
+    "observed_at": "2026-12-05T11:00:00Z"
+   }
+  ],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "assertions",
+    "d1",
+    "assertion_structure"
+   ],
+   "value": "established"
+  },
+  {
+   "path": [
+    "@x",
+    "assertions",
+    "d1",
+    "authority_resolution"
+   ],
+   "value": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:2ad41e8a4e742128a8c2daa5f22b614cb9991b8efd007487d6746b49671d96cd"
+   }
+  },
+  "artifacts": {
+   "sha256:2ad41e8a4e742128a8c2daa5f22b614cb9991b8efd007487d6746b49671d96cd": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 0
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "d1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "declaration",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+      "action_authority_link": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+      "provenance": {},
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

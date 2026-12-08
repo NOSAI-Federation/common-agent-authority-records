@@ -1,0 +1,66 @@
+{
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-v15",
+ "timestamp_policy": {
+  "policy_id": "v15-a",
+  "version": "1"
+ },
+ "inputs": {
+  "x": {
+   "structure": "established",
+   "artifact": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+  }
+ },
+ "artifacts": {
+  "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c": {
+   "inputs": [
+    "x"
+   ],
+   "integrity": "established",
+   "attribution": "established",
+   "existence": {
+    "state": "established",
+    "upper_bound": "2026-12-06T06:00:01Z",
+    "sources": [
+     {
+      "input": "x",
+      "index": 0
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "input": "x",
+     "index": 0,
+     "type": "rfc3161",
+     "state": "established",
+     "provenance": {
+      "policy_id": "v15-a",
+      "version": "1",
+      "entry": 0,
+      "signer_certificate_sha256": "63d37f1b4539bacbd1e6c4aeeef1c28a61d5565fbbbe782fd1034d466cc11b33",
+      "policy_oid": "1.2.3.4.1"
+     }
+    }
+   ],
+   "assertions": {
+    "r1": {
+     "kind": "request",
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "self_attestation": "established",
+     "scope_extent": "total",
+     "authority_resolution": "established",
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "links": []
+    }
+   }
+  }
+ },
+ "findings": []
+}

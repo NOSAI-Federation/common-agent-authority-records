@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c": {
+      "assertions": {
+        "r1": {
+          "assertion_structure": "established",
+          "authority_resolution": "established",
+          "claimed_basis": "self",
+          "kind": "request",
+          "links": [],
+          "provenance": {
+            "authority_resolution": {
+              "source": "written",
+              "statements": []
+            }
+          },
+          "scope_extent": "total",
+          "self_attestation": "established"
+        }
+      },
+      "attribution": "established",
+      "evidence": [
+        {
+          "index": 0,
+          "input": "x",
+          "provenance": {
+            "entry": 1,
+            "policy_id": "aar-test-pki",
+            "policy_oid": "1.2.3.4.1",
+            "signer_certificate_sha256": "d264f50bc80f402a44c92fbbeb790c57ba07a5604014792f2b099467239e9874",
+            "version": "1"
+          },
+          "state": "established",
+          "type": "rfc3161"
+        }
+      ],
+      "existence": {
+        "sources": [
+          {
+            "index": 0,
+            "input": "x"
+          }
+        ],
+        "state": "established",
+        "upper_bound": "2026-12-06T02:04:45Z"
+      },
+      "inputs": [
+        "x"
+      ],
+      "integrity": "established"
+    }
+  },
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "findings": [],
+  "inputs": {
+    "x": {
+      "artifact": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c",
+      "structure": "established"
+    }
+  },
+  "timestamp_policy": {
+    "policy_id": "aar-test-pki",
+    "version": "1"
+  }
+}

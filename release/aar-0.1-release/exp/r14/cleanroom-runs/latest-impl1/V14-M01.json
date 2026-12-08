@@ -1,0 +1,17 @@
+{
+ "artifacts": {},
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [
+  {
+   "artifacts": [],
+   "code": "INPUT_LIMIT_EXCEEDED",
+   "inputs": []
+  }
+ ],
+ "inputs": {},
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

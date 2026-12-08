@@ -1,0 +1,30 @@
+{
+"line": 398,
+"source": "if not isinstance(policy, dict) or set(policy) != {'policy_id', 'version', 'entries'}: raise ValueError('policy keys must be policy_id, version, entries')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-398
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"'NoneType' object is not subscriptable"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-398
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"'policy_id'"
+],
+"raised": null
+}
+]
+}

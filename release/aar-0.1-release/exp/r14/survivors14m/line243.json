@@ -1,0 +1,19 @@
+{
+"line": 243,
+"source": "if len(si) < 6 or si[0][0] != 0x02 or si[2][0] != 0x30: raise DerError('SignerInfo fields')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-243,
+247
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"signed attributes required for id-ct-TSTInfo"
+],
+"raised": null
+}
+]
+}

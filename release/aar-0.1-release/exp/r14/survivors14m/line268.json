@@ -1,0 +1,18 @@
+{
+"line": 268,
+"source": "if not ok: raise DerError('embedded certificate is not a DER X.509 certificate')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-268
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"unexpected ValueError: error parsing asn1 value: ParseError { kind: InvalidValue, location: [\"Certificate::tbs_cert\", \"TbsCertificate::raw_extensions\", 2, \"Extension::critical\"] }"
+],
+"raised": null
+}
+]
+}

@@ -1,0 +1,96 @@
+{
+ "artifacts": {
+  "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce": {
+   "assertions": {
+    "r1": {
+     "action_authority_link": "unresolved:CONTEXT_CONFLICT",
+     "assertion_structure": "established",
+     "authority_resolution": "unresolved:CONTEXT_CONFLICT",
+     "claimed_basis": "self",
+     "kind": "request",
+     "links": [],
+     "provenance": {},
+     "scope_extent": "total",
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 0
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "q"
+   ],
+   "integrity": "established"
+  },
+  "sha256:d9588f9f48b170defcdde359a61d660c52dbb12977178bf4982babbcb6fa6ff2": {
+   "assertions": {
+    "k1": {
+     "action_authority_link": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+     "assertion_structure": "established",
+     "authority_resolution": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+       "provenance": {
+        "recipient": {
+         "basis": "issuer"
+        }
+       },
+       "recipient": "established",
+       "reference_resolution": "established",
+       "relation": "answers",
+       "relationship_support": "unresolved:AUTHORITY_VIA_ACTION_UNRESOLVED",
+       "target": "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce"
+      }
+     ],
+     "provenance": {},
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 1
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "k": {
+   "artifact": "sha256:d9588f9f48b170defcdde359a61d660c52dbb12977178bf4982babbcb6fa6ff2",
+   "structure": "established"
+  },
+  "q": {
+   "artifact": "sha256:61016d18e2305d0fd19fd722ca8dbbcade5c8916200bff918ea5bf04ee82fbce",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "artifacts": {
+  "sha256:6f86fd05175c5cb11b2c151ad9c7e7758ae1c551e24484e4dc71ba723f5d4c4d": {
+   "assertions": {
+    "k1": {
+     "assertion_structure": "established",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "not_applicable",
+       "provenance": {},
+       "recipient": "not_established",
+       "reference_resolution": "established",
+       "relation": "answers",
+       "relationship_support": "not_established",
+       "target": "sha256:9822583349556638b73ae41f009c6020356e4ed8efa7718da9a7a5bf483425db"
+      }
+     ],
+     "provenance": {},
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 1
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "k"
+   ],
+   "integrity": "established"
+  },
+  "sha256:9822583349556638b73ae41f009c6020356e4ed8efa7718da9a7a5bf483425db": {
+   "assertions": {
+    "r1": {
+     "assertion_structure": "failed:STRUCTURE_INVALID_FOR_KIND",
+     "claimed_basis": "self",
+     "kind": "request",
+     "links": [],
+     "provenance": {},
+     "self_attestation": "not_established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [],
+   "existence": {
+    "sources": [
+     {
+      "observation": 0
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T11:00:00Z"
+   },
+   "inputs": [
+    "q"
+   ],
+   "integrity": "established"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [],
+ "inputs": {
+  "k": {
+   "artifact": "sha256:6f86fd05175c5cb11b2c151ad9c7e7758ae1c551e24484e4dc71ba723f5d4c4d",
+   "structure": "established"
+  },
+  "q": {
+   "artifact": "sha256:9822583349556638b73ae41f009c6020356e4ed8efa7718da9a7a5bf483425db",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "no-timestamps",
+  "version": "1"
+ }
+}

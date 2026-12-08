@@ -1,0 +1,138 @@
+{
+ "token_time_min": "2026-12-05T23:30:11Z",
+ "key_valid_until": "2026-12-05T23:40:11Z",
+ "results": {
+  "S2-01 provider token, request inherits through the acknowledgement": {
+   "a1": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-02 no time evidence anywhere": {
+   "a1": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a2": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-03 bank token only, request reached through notification then request": {
+   "a1": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a4": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-04 token over a tampered provider record that still commits to the request": {
+   "a1": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "established",
+    "integrity": "failed:INVALID_SIGNATURE",
+    "attribution": "not_established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-05 request observed, provider record does not inherit backwards": {
+   "a1": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a2": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a3": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  },
+  "S2-06 changed request bytes, nothing commits to them": {
+   "a1": {
+    "existence": "not_established",
+    "integrity": "failed:INVALID_SIGNATURE",
+    "attribution": "not_established"
+   },
+   "a2": {
+    "existence": "established",
+    "integrity": "established",
+    "attribution": "established"
+   },
+   "a3": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+   },
+   "a4": {
+    "existence": "not_established",
+    "integrity": "established",
+    "attribution": "established"
+   }
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "T1 key valid until 1h after the token, context accepts 60s for freetsa policy 1.2.3.4.1": {
+  "integrity": "ok",
+  "existence": "established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "accuracy_s": 60
+   }
+  ],
+  "attribution": "established"
+ },
+ "T2 same, no accepted bound for that TSA and policy": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "policy": "1.2.3.4.1",
+    "accuracy": "unspecified",
+    "finding": "TIME_ACCURACY_UNAVAILABLE"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T3 key valid until 30s after the token, accuracy 60s": {
+  "integrity": "ok",
+  "existence": "established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "accuracy_s": 60
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T4 token for another artifact": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "failed:TIME_EVIDENCE_UNBOUND"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T5 token with one byte flipped near the end": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "failed:TIME_EVIDENCE_INVALID"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T6 context without the TSA certificates": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "unresolved:TIME_EVIDENCE_TRUST_UNAVAILABLE"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T7 OpenTimestamps proof, calendars still pending": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "opentimestamps",
+    "result": "not_established",
+    "finding": "PENDING_TIME_ATTESTATION"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T8 pending OTS, a broken token and a good token together": {
+  "integrity": "ok",
+  "existence": "established",
+  "entries": [
+   {
+    "type": "opentimestamps",
+    "result": "not_established",
+    "finding": "PENDING_TIME_ATTESTATION"
+   },
+   {
+    "type": "rfc3161",
+    "result": "failed:TIME_EVIDENCE_INVALID"
+   },
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "accuracy_s": 60
+   }
+  ],
+  "attribution": "established"
+ },
+ "T9 accepted bound exists only for a different policy of the same TSA": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "policy": "1.2.3.4.1",
+    "accuracy": "unspecified",
+    "finding": "TIME_ACCURACY_UNAVAILABLE"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ },
+ "T10 accepted bound exists only for a different TSA with the same policy": {
+  "integrity": "ok",
+  "existence": "not_established",
+  "entries": [
+   {
+    "type": "rfc3161",
+    "result": "established",
+    "policy": "1.2.3.4.1",
+    "accuracy": "unspecified",
+    "finding": "TIME_ACCURACY_UNAVAILABLE"
+   }
+  ],
+  "attribution": "unresolved:KEY_VALIDITY_UNRESOLVED"
+ }
+}

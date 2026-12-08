@@ -1,0 +1,166 @@
+{
+ "vector": "C15-16",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "a CA-issued signer listed as its own anchor ends at 06:00:00 and genTime is 06:00:00, its last second: valid",
+ "requirements": [
+  "R10-08",
+  "R10-17"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-c1-0001\", \"record_issuer\": \"customer:c-1\", \"recorded_at\": \"2026-12-05T10:00:00Z\", \"assertions\": [{\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"r1\", \"kind\": \"request\", \"actor\": \"customer:c-1\", \"basis\": \"self\", \"recipient\": \"provider:p-1\", \"scope\": {\"extent\": \"total\"}, \"requested_at\": \"2026-12-05T10:00:00Z\", \"requested_effective_at\": \"2026-12-05T10:00:00Z\", \"event_ref\": {\"namespace\": \"https://customer-app.example/withdrawals\", \"value\": \"wd-0001\"}}]}}, \"signature\": \"eccf7002b5089a46ac8a586effccfa0df812fbca3625e4cec5f9149ca87b3a706d8cab184fb7e02e347f472f36cf062a384f3607bb5b856fdb84c84fe5951203\"}, \"evidence\": [{\"type\": \"rfc3161\", \"proof\": \"3082066506092a864886f70d010702a082065630820652020103310d300b06096086480165030402013068060b2a864886f70d0109100104a0590457305502010106042a0304013031300d0609608648016503040201050004204c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c020107180f32303236313230363036303030305a3003020101a08203303082032c30820214a003020102020112300d06092a864886f70d01010b05003021311f301d06035504030c1643616e64696461746520696e7465726d656469617465301e170d3236313230353036303030305a170d3236313230363036303030305a30183116301406035504030c0d43616e6469646174652054534130820122300d06092a864886f70d01010105000382010f003082010a0282010100c24602c2d56a20233304aee799015ca93d1345c462e486e8100f878730898d0370d990d2482b5de29ebc9a16d24b1276dba624360b6ac2d64fa37c92e1b0ca57adbe9a7fbae83f3efac8c56f358ee8d441a47f76c0c7d510746b4ac9eb969fd2623c463cc58850f78b478bd68911d6eba3e16c6bdd894ee6945e3cce998b60295420028410b152ef4b3dd9fa4490937626c05072aa56687269cc5174b2a968a5487ad649cbe93845eb08eabf3470564ef1770dd0a21f3f94c25e2d736addc32bd2699f145b8c253540bc5bb7b1e8be5c5109c53eee56cd6d19621700b6479d3c8065f7ccaa108dda583219a8730c06a941430686f0b87e8e120e0aee289d0d310203010001a3783076300c0603551d130101ff04023000300e0603551d0f0101ff040403020780301d0603551d0e041604140056b45b1c739414372750154f8956784d2421c9301f0603551d23041830168014e663c441f1d8ae75661cf526818991c84e17ea0930160603551d250101ff040c300a06082b06010505070308300d06092a864886f70d01010b050003820101007ec400a7c4bc06f36ca29bfb179c1b6db259ce2338b02d3a9b84fc9f5f7ab94ce654a4706306b83de3f41eb829ac9251ba254eb176f677a75c859ee64edd85f09c900ce8b61e6db5ef8281baa9f036d6b0c024575ce0a1b2732cca9606e781a3486838108afb2f862c3aa9d64fe56b90bc447ad605f97c11d3cbc30d7d6181f6b4a1598fcef1cede82f6ff37c969c22cf97ef5772b38502e8c52e1bb262fd70446e51aac2434a710fc80c59ba6215332e7ac2b003be0785b992ab230bc65414f93725c246ca8b2e1a945d43de8a3618d607b41a708b874fe5b393ce816eecaf1586184073fd854ca51555f2cfa7c2bca1fd4048046fe0c8f3107be28213d7c313182029e3082029a02010130263021311f301d06035504030c1643616e64696461746520696e7465726d656469617465020112300b0609608648016503040201a082014b301a06092a864886f70d010903310d060b2a864886f70d0109100104301c06092a864886f70d010905310f170d3236313230373232353934325a302f06092a864886f70d01090431220420879d6b1e74e6f76b40f5798c347e7ced3325b3462afd6d56e66a95a9c6aa76973063060b2a864886f70d010910022f315430523050304e042076599b2228c97dc6f10865c285f1712be0f696b5b6e31c2a0136780b26f961fa302a3025a4233021311f301d06035504030c1643616e64696461746520696e7465726d656469617465020112307906092a864886f70d01090f316c306a300b060960864801650304012a300b0609608648016503040116300b0609608648016503040102300a06082a864886f70d0307300e06082a864886f70d030202020080300d06082a864886f70d0302020140300706052b0e030207300d06082a864886f70d0302020128300d06092a864886f70d010101050004820100242cfb002e47c39cdcdee33c08bac55f3546be3adb335236b2dbd71e3e5524baff20f2246f4eda2589fb87ed3ab038c06e7cb9f8b2ad4c2c07005c1e4fcc7dcf2e1147245855148b715ee0b7619df4a160484d6d72d8f088da0f7608b599dcb927dc320b7d81474cbec2fd6565d3f2c7abfd21c46f8d806a55aa3e39954d91e800d840cc6512048a43781b875cce2a6308c97785bc1562681cb697d7f6418dfa897138575200493cbb51ff2441b0af86bf8763c59adf43081a6524a9575855fb08805382a87cb4ceccb5c87642c758de466d2f796b826802a7a9ecc1ee12a3ba4391a22c2f0b2c71b5912c8457a1d32dcc758bb93351f247aa91bbd3d5c303ea\"}]}"
+ },
+ "context": {
+  "context_id": "ctx-candidate",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "candidate-14m",
+   "version": "1",
+   "entries": [
+    {
+     "signer_certificate": "MIIDLDCCAhSgAwIBAgIBEjANBgkqhkiG9w0BAQsFADAhMR8wHQYDVQQDDBZDYW5kaWRhdGUgaW50ZXJtZWRpYXRlMB4XDTI2MTIwNTA2MDAwMFoXDTI2MTIwNjA2MDAwMFowGDEWMBQGA1UEAwwNQ2FuZGlkYXRlIFRTQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMJGAsLVaiAjMwSu55kBXKk9E0XEYuSG6BAPh4cwiY0DcNmQ0kgrXeKevJoW0ksSdtumJDYLasLWT6N8kuGwyletvpp/uug/PvrIxW81jujUQaR/dsDH1RB0a0rJ65af0mI8RjzFiFD3i0eL1okR1uuj4Wxr3YlO5pRePM6Zi2ApVCAChBCxUu9LPdn6RJCTdibAUHKqVmhyacxRdLKpaKVIetZJy+k4ResI6r80cFZO8XcN0KIfP5TCXi1zat3DK9JpnxRbjCU1QLxbt7HovlxRCcU+7lbNbRliFwC2R508gGX3zKoQjdpYMhmocwwGqUFDBobwuH6OEg4K7iidDTECAwEAAaN4MHYwDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwHQYDVR0OBBYEFABWtFscc5QUNydQFU+JVnhNJCHJMB8GA1UdIwQYMBaAFOZjxEHx2K51Zhz1JoGJkchOF+oJMBYGA1UdJQEB/wQMMAoGCCsGAQUFBwMIMA0GCSqGSIb3DQEBCwUAA4IBAQB+xACnxLwG82yim/sXnBttslnOIziwLTqbhPyfX3q5TOZUpHBjBrg94/QeuCmsklG6JU6xdvZ3p1yFnuZO3YXwnJAM6LYebbXvgoG6qfA21rDAJFdc4KGycyzKlgbngaNIaDgQivsvhiw6qdZP5WuQvER61gX5fBHTy8MNfWGB9rShWY/O8c7egvb/N8lpwiz5fvV3KzhQLoxS4bsmL9cERuUarCQ0pxD8gMWbpiFTMuesKwA74HhbmSqyMLxlQU+TclwkbKiy4alF1D3oo2GNYHtBpwi4dP5bOTzoFu7K8VhhhAc/2FTKUVVfLPp8K8of1ASARv4MjzEHvighPXwx",
+     "trust_anchors": [
+      "MIIDLDCCAhSgAwIBAgIBEjANBgkqhkiG9w0BAQsFADAhMR8wHQYDVQQDDBZDYW5kaWRhdGUgaW50ZXJtZWRpYXRlMB4XDTI2MTIwNTA2MDAwMFoXDTI2MTIwNjA2MDAwMFowGDEWMBQGA1UEAwwNQ2FuZGlkYXRlIFRTQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMJGAsLVaiAjMwSu55kBXKk9E0XEYuSG6BAPh4cwiY0DcNmQ0kgrXeKevJoW0ksSdtumJDYLasLWT6N8kuGwyletvpp/uug/PvrIxW81jujUQaR/dsDH1RB0a0rJ65af0mI8RjzFiFD3i0eL1okR1uuj4Wxr3YlO5pRePM6Zi2ApVCAChBCxUu9LPdn6RJCTdibAUHKqVmhyacxRdLKpaKVIetZJy+k4ResI6r80cFZO8XcN0KIfP5TCXi1zat3DK9JpnxRbjCU1QLxbt7HovlxRCcU+7lbNbRliFwC2R508gGX3zKoQjdpYMhmocwwGqUFDBobwuH6OEg4K7iidDTECAwEAAaN4MHYwDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwHQYDVR0OBBYEFABWtFscc5QUNydQFU+JVnhNJCHJMB8GA1UdIwQYMBaAFOZjxEHx2K51Zhz1JoGJkchOF+oJMBYGA1UdJQEB/wQMMAoGCCsGAQUFBwMIMA0GCSqGSIb3DQEBCwUAA4IBAQB+xACnxLwG82yim/sXnBttslnOIziwLTqbhPyfX3q5TOZUpHBjBrg94/QeuCmsklG6JU6xdvZ3p1yFnuZO3YXwnJAM6LYebbXvgoG6qfA21rDAJFdc4KGycyzKlgbngaNIaDgQivsvhiw6qdZP5WuQvER61gX5fBHTy8MNfWGB9rShWY/O8c7egvb/N8lpwiz5fvV3KzhQLoxS4bsmL9cERuUarCQ0pxD8gMWbpiFTMuesKwA74HhbmSqyMLxlQU+TclwkbKiy4alF1D3oo2GNYHtBpwi4dP5bOTzoFu7K8VhhhAc/2FTKUVVfLPp8K8of1ASARv4MjzEHvighPXwx"
+     ],
+     "policy_oid": "1.2.3.4.1",
+     "floor_ns": 1000000000,
+     "absent_accuracy_ns": null,
+     "compromised_at": null
+    }
+   ]
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "evidence",
+    0,
+    "state"
+   ],
+   "value": "established"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-candidate",
+  "timestamp_policy": {
+   "policy_id": "candidate-14m",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+   }
+  },
+  "artifacts": {
+   "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-06T06:00:01Z",
+     "sources": [
+      {
+       "input": "x",
+       "index": 0
+      }
+     ]
+    },
+    "evidence": [
+     {
+      "input": "x",
+      "index": 0,
+      "type": "rfc3161",
+      "state": "established",
+      "provenance": {
+       "policy_id": "candidate-14m",
+       "version": "1",
+       "entry": 0,
+       "signer_certificate_sha256": "76599b2228c97dc6f10865c285f1712be0f696b5b6e31c2a0136780b26f961fa",
+       "policy_oid": "1.2.3.4.1"
+      }
+     }
+    ],
+    "assertions": {
+     "r1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "request",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": []
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

@@ -1,0 +1,97 @@
+{
+  "artifacts": {
+    "sha256:8255ed7b1d0ba14ad73c5fd3d62f86dbf463b64c03e5cb19da5ac16a8bed0d3e": {
+      "assertions": {
+        "d1": {
+          "assertion_structure": "established",
+          "authority_resolution": "established",
+          "claimed_basis": "self",
+          "kind": "declaration",
+          "links": [],
+          "provenance": {
+            "authority_resolution": {
+              "source": "written",
+              "statements": []
+            },
+            "scope_extent": {
+              "derived": true
+            }
+          },
+          "scope_extent": "unknown",
+          "self_attestation": "established"
+        }
+      },
+      "attribution": "established",
+      "evidence": [],
+      "existence": {
+        "sources": [
+          {
+            "observation": 0
+          }
+        ],
+        "state": "established",
+        "upper_bound": "2026-12-05T11:00:00Z"
+      },
+      "inputs": [
+        "d"
+      ],
+      "integrity": "established"
+    },
+    "sha256:ac05ac734ec0c1e840bda7944b01c5e26c43a25b83a9675c2fc0101b90340f10": {
+      "assertions": {
+        "k1": {
+          "assertion_structure": "established",
+          "claimed_basis": "self",
+          "kind": "acknowledgement",
+          "links": [
+            {
+              "assertion_id": "d1",
+              "attributed_link_claim": "established",
+              "authority_match": "not_applicable",
+              "provenance": {},
+              "recipient": "not_applicable",
+              "reference_resolution": "established",
+              "relation": "answers",
+              "relationship_support": "established",
+              "target": "sha256:8255ed7b1d0ba14ad73c5fd3d62f86dbf463b64c03e5cb19da5ac16a8bed0d3e"
+            }
+          ],
+          "provenance": {},
+          "self_attestation": "established"
+        }
+      },
+      "attribution": "established",
+      "evidence": [],
+      "existence": {
+        "sources": [
+          {
+            "observation": 1
+          }
+        ],
+        "state": "established",
+        "upper_bound": "2026-12-05T11:00:00Z"
+      },
+      "inputs": [
+        "k"
+      ],
+      "integrity": "established"
+    }
+  },
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "findings": [],
+  "inputs": {
+    "d": {
+      "artifact": "sha256:8255ed7b1d0ba14ad73c5fd3d62f86dbf463b64c03e5cb19da5ac16a8bed0d3e",
+      "structure": "established"
+    },
+    "k": {
+      "artifact": "sha256:ac05ac734ec0c1e840bda7944b01c5e26c43a25b83a9675c2fc0101b90340f10",
+      "structure": "established"
+    }
+  },
+  "timestamp_policy": {
+    "policy_id": "no-timestamps",
+    "version": "1"
+  }
+}

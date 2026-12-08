@@ -1,0 +1,43 @@
+C15-01 established  
+C15-02 established  
+C15-03 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-04 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-05 established  
+C15-06 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-07 established  
+C15-08 established  
+C15-09 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-10 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-11 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-12 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-13 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-14 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-15 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-16 established  
+C15-17 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-18 established  
+C15-19 failed TIME_EVIDENCE_INVALID signer not yet valid at genTime
+C15-20 failed TIME_EVIDENCE_INVALID RFC 3161 verification
+C15-21 established  
+C15-22 established  
+  C15-01 at 1796536800: exit 0, Verification: OK
+  C15-02 at 1796536800: exit 0, Verification: OK
+  C15-03 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate has expired
+  C15-04 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate is not yet valid or the system clock is incorrect
+  C15-05 at 1796536800: exit 0, Verification: OK
+  C15-06 at 1796536801: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate has expired
+  C15-07 at 1796536800: exit 0, Verification: OK
+  C15-08 at 1796536800: exit 0, Verification: OK
+  C15-09 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate has expired
+  C15-10 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate is not yet valid or the system clock is incorrect
+  C15-11 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-12 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-13 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-14 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-15 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-16 at 1796536800: exit 0, Verification: OK
+  C15-17 at 1796536801: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:certificate has expired
+  C15-18 at 1796536800: exit 0, Verification: OK
+  C15-20 at 1796536800: exit 1, crypto/ts/ts_rsp_verify.c:190:Verify error:unsuitable certificate purpose
+  C15-21 at 1796536800: exit 0, Verification: OK
+  C15-22 at 1796536800: exit 0, Verification: OK

@@ -1,0 +1,189 @@
+{
+ "vector": "V14-G23",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "self_attestation: integrity failed decides before the actor equals the issuer",
+ "requirements": [
+  "R9-06",
+  "R8-07"
+ ],
+ "documents": {
+  "x": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-p1-0001\", \"record_issuer\": \"provider:p-1\", \"recorded_at\": \"2026-12-05T10:00:05Z\", \"assertions\": [{\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"k1\", \"kind\": \"acknowledgement\", \"actor\": \"provider:p-1\", \"basis\": \"self\", \"received_at\": \"2026-12-05T10:00:01Z\", \"related\": [{\"relation\": \"answers\", \"target\": \"sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c\", \"assertion_id\": \"r1\"}]}, {\"authority_ref\": {\"namespace\": \"https://provider.example/grants\", \"value\": \"g-77\"}, \"authority_instance\": {\"namespace\": \"https://provider.example/grant-authorizations\", \"value\": \"g-77/auth-1\"}, \"assertion_id\": \"ap1\", \"kind\": \"application_report\", \"actor\": \"provider:p-1\", \"basis\": \"self\", \"outcome\": \"applied\", \"applied_at\": \"2026-12-05T10:00:06Z\", \"scope\": {\"extent\": \"total\"}, \"authority_domain\": \"https://provider.example\", \"related\": [{\"relation\": \"applies\", \"target\": \"sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c\", \"assertion_id\": \"r1\"}]}]}}, \"signature\": \"ed0e105c5f95eb502767299b5a2d565780cedc852ad2f1b160b9104f64befdd9a8cdf49152541a780cc774cfda626ac6b593190a4b4789bf780f39bf67a1880f\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [
+   {
+    "artifact_digest": "sha256:dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0",
+    "observed_at": "2026-12-05T11:00:00Z"
+   }
+  ],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@x",
+    "integrity"
+   ],
+   "value": "failed:INVALID_SIGNATURE"
+  },
+  {
+   "path": [
+    "@x",
+    "assertions",
+    "k1",
+    "self_attestation"
+   ],
+   "value": "not_established"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "x": {
+    "structure": "established",
+    "artifact": "sha256:dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0"
+   }
+  },
+  "artifacts": {
+   "sha256:dfaea512fb16044a3f07aed2a1c36da0314260897ba51aa9d156c1301473eaa0": {
+    "inputs": [
+     "x"
+    ],
+    "integrity": "failed:INVALID_SIGNATURE",
+    "attribution": "not_established",
+    "existence": {
+     "state": "established",
+     "upper_bound": "2026-12-05T11:00:00Z",
+     "sources": [
+      {
+       "observation": 0
+      }
+     ]
+    },
+    "evidence": [],
+    "assertions": {
+     "k1": {
+      "assertion_structure": "established",
+      "self_attestation": "not_established",
+      "kind": "acknowledgement",
+      "claimed_basis": "self",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": [
+       {
+        "relation": "answers",
+        "assertion_id": "r1",
+        "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c",
+        "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "attributed_link_claim": "not_established",
+        "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "recipient": "unresolved:RECIPIENT_UNRESOLVED",
+        "provenance": {}
+       }
+      ]
+     },
+     "ap1": {
+      "assertion_structure": "established",
+      "self_attestation": "not_established",
+      "kind": "application_report",
+      "claimed_basis": "self",
+      "scope_extent": "total",
+      "authority_resolution": "established",
+      "provenance": {
+       "authority_resolution": {
+        "source": "written",
+        "statements": []
+       }
+      },
+      "links": [
+       {
+        "relation": "applies",
+        "assertion_id": "r1",
+        "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c",
+        "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "attributed_link_claim": "not_established",
+        "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "provenance": {}
+       }
+      ]
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

@@ -1,0 +1,19 @@
+{
+"line": 134,
+"source": "if not der_bool(b[f[1][1]:f[1][2]]): raise DerError('DER: critical FALSE must be omitted')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-134,
+135
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"unrecognized critical extension 1.2.3.4.99"
+],
+"raised": null
+}
+]
+}

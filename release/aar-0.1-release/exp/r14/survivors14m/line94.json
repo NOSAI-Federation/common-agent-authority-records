@@ -1,0 +1,18 @@
+{
+"line": 94,
+"source": "if not v: raise DerError('empty oid')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-94
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"unexpected IndexError: pop from empty list"
+],
+"raised": null
+}
+]
+}

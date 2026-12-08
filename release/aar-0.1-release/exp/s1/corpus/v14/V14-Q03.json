@@ -1,0 +1,147 @@
+{
+ "vector": "V14-Q03",
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "description": "acknowledgement without authority, target unavailable",
+ "requirements": [
+  "R13-12"
+ ],
+ "documents": {
+  "k": "{\"artifact\": {\"protected\": {\"binding\": \"agent-authority-record/jcs-ed25519/0.1\", \"alg\": \"Ed25519\", \"pub\": \"0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f\", \"content\": {\"record_form\": \"revocation_record\", \"record_id\": \"rec-ack\", \"record_issuer\": \"provider:p-1\", \"recorded_at\": \"2026-12-05T10:10:00Z\", \"assertions\": [{\"assertion_id\": \"k1\", \"kind\": \"acknowledgement\", \"actor\": \"provider:p-1\", \"basis\": \"self\", \"related\": [{\"relation\": \"answers\", \"target\": \"sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c\", \"assertion_id\": \"r1\"}]}]}}, \"signature\": \"3be15836df31c0f7143804aac3e2ecb930b74262458a6204ccd2b7fa097622836203727af7dfea50c13553a2fb7e83d9d6bb3bb1de9fe40e20a4b2b343eb180e\"}, \"evidence\": []}"
+ },
+ "context": {
+  "context_id": "ctx-default",
+  "evaluation_time": "2026-12-06T00:00:00Z",
+  "party_records": [
+   {
+    "party_id": "customer",
+    "identifiers": [
+     "customer:c-1"
+    ]
+   },
+   {
+    "party_id": "provider",
+    "identifiers": [
+     "provider:p-1"
+    ]
+   },
+   {
+    "party_id": "bank",
+    "identifiers": [
+     "bank:w-1"
+    ]
+   },
+   {
+    "party_id": "bank-agent",
+    "identifiers": [
+     "bank:agent-9"
+    ]
+   }
+  ],
+  "key_bindings": [
+   {
+    "key": "364a389c6934323e432a00cb70a0e1b924f8540bdfbb8ccc72b45363b04e3051",
+    "party": "customer",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "0c22ad2bcb8bff7ee8f65d789c38815b5a08a907739baa73d81525918b2f261f",
+    "party": "provider",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "69bd6e6748358182a889ff4edf0d442a15c80ce84fd9e60eee102420f12dae10",
+    "party": "bank",
+    "valid_from": null,
+    "valid_until": null
+   },
+   {
+    "key": "d498cb5cebafc01f5aced756da3735960ab9a752685f6968d47157b835a31e7c",
+    "party": "bank-agent",
+    "valid_from": null,
+    "valid_until": null
+   }
+  ],
+  "observations": [],
+  "representation": [],
+  "representation_complete": [],
+  "authority_statements": [],
+  "action_authority_statements": [],
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1",
+   "entries": []
+  },
+  "verification_question": {
+   "authority_ref": {
+    "namespace": "https://provider.example/grants",
+    "value": "g-77"
+   }
+  }
+ },
+ "key_results": [
+  {
+   "path": [
+    "@k",
+    "assertions",
+    "k1",
+    "question_relevance"
+   ],
+   "value": "unresolved:LINK_TARGET_UNAVAILABLE"
+  }
+ ],
+ "expected": {
+  "binding": "agent-authority-record/jcs-ed25519/0.1",
+  "context_id": "ctx-default",
+  "timestamp_policy": {
+   "policy_id": "no-timestamps",
+   "version": "1"
+  },
+  "inputs": {
+   "k": {
+    "structure": "established",
+    "artifact": "sha256:c10aefdf5e829bee156f91055a2b2e2d3001bfbe7d6f28863d21f79bf48e1b0e"
+   }
+  },
+  "artifacts": {
+   "sha256:c10aefdf5e829bee156f91055a2b2e2d3001bfbe7d6f28863d21f79bf48e1b0e": {
+    "inputs": [
+     "k"
+    ],
+    "integrity": "established",
+    "attribution": "established",
+    "existence": {
+     "state": "not_established",
+     "upper_bound": null,
+     "sources": []
+    },
+    "evidence": [],
+    "assertions": {
+     "k1": {
+      "assertion_structure": "established",
+      "self_attestation": "established",
+      "kind": "acknowledgement",
+      "claimed_basis": "self",
+      "question_relevance": "unresolved:LINK_TARGET_UNAVAILABLE",
+      "provenance": {},
+      "links": [
+       {
+        "relation": "answers",
+        "assertion_id": "r1",
+        "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c",
+        "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "attributed_link_claim": "established",
+        "authority_match": "not_applicable",
+        "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+        "recipient": "unresolved:RECIPIENT_UNRESOLVED",
+        "provenance": {}
+       }
+      ]
+     }
+    }
+   }
+  },
+  "findings": []
+ }
+}

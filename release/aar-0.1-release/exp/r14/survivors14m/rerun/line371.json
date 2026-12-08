@@ -1,0 +1,42 @@
+{
+"line": 371,
+"source": "if not isinstance(b64, str) or not b64 or not re.fullmatch(r'[A-Za-z0-9+/]+={0,2}', b64, re.ASCII): raise ValueError('certificate is not base64')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-371
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"Only base64 data is allowed"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-371
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"Only base64 data is allowed"
+],
+"raised": null
+},
+{
+"fn": "token_bound",
+"seq": [
+-371
+],
+"result": [
+"unresolved",
+"CONTEXT_INVALID",
+"Only base64 data is allowed"
+],
+"raised": null
+}
+]
+}

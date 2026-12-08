@@ -1,0 +1,19 @@
+{
+"line": 217,
+"source": "if t != 0x30 or e != len(b): raise DerError('ContentInfo outer')",
+"calls": [
+{
+"fn": "token_bound",
+"seq": [
+-217,
+57
+],
+"result": [
+"failed",
+"TIME_EVIDENCE_INVALID",
+"truncated"
+],
+"raised": null
+}
+]
+}

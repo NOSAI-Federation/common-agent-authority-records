@@ -1,0 +1,119 @@
+{
+ "artifacts": {
+  "sha256:712147f56ce2f795039cf47d6ff44b77fb6bff87a113ba0d7d5d230c9dd31be5": {
+   "assertions": {
+    "ap1": {
+     "assertion_structure": "established",
+     "authority_resolution": "established",
+     "claimed_basis": "self",
+     "kind": "application_report",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "provenance": {},
+       "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "relation": "applies",
+       "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+      }
+     ],
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "scope_extent": "total",
+     "self_attestation": "established"
+    },
+    "k1": {
+     "assertion_structure": "established",
+     "authority_resolution": "established",
+     "claimed_basis": "self",
+     "kind": "acknowledgement",
+     "links": [
+      {
+       "assertion_id": "r1",
+       "attributed_link_claim": "established",
+       "authority_match": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "provenance": {},
+       "recipient": "unresolved:RECIPIENT_UNRESOLVED",
+       "reference_resolution": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "relation": "answers",
+       "relationship_support": "unresolved:LINK_TARGET_UNAVAILABLE",
+       "target": "sha256:4c68a2c052b7a7165441d72dd70cca5cbb234bef49cb963a04a7a3eed58e7e7c"
+      }
+     ],
+     "provenance": {
+      "authority_resolution": {
+       "source": "written",
+       "statements": []
+      }
+     },
+     "self_attestation": "established"
+    }
+   },
+   "attribution": "established",
+   "evidence": [
+    {
+     "index": 0,
+     "input": "p",
+     "provenance": {
+      "entry": 0,
+      "policy_id": "freetsa-1.2.3.4.1",
+      "policy_oid": "1.2.3.4.1",
+      "signer_certificate_sha256": "32e841a95cc1164101ffde41298ef2fc75c1c4372ef095e88a6bbd47dfb191fc",
+      "version": "1"
+     },
+     "state": "established",
+     "type": "rfc3161"
+    }
+   ],
+   "existence": {
+    "sources": [
+     {
+      "index": 0,
+      "input": "p"
+     }
+    ],
+    "state": "established",
+    "upper_bound": "2026-12-05T23:30:11Z"
+   },
+   "inputs": [
+    "p",
+    "q"
+   ],
+   "integrity": "established"
+  }
+ },
+ "binding": "agent-authority-record/jcs-ed25519/0.1",
+ "context_id": "ctx-default",
+ "findings": [
+  {
+   "artifacts": [
+    "sha256:712147f56ce2f795039cf47d6ff44b77fb6bff87a113ba0d7d5d230c9dd31be5"
+   ],
+   "code": "DUPLICATE_ARTIFACT",
+   "inputs": [
+    "p",
+    "q"
+   ]
+  }
+ ],
+ "inputs": {
+  "p": {
+   "artifact": "sha256:712147f56ce2f795039cf47d6ff44b77fb6bff87a113ba0d7d5d230c9dd31be5",
+   "structure": "established"
+  },
+  "q": {
+   "artifact": "sha256:712147f56ce2f795039cf47d6ff44b77fb6bff87a113ba0d7d5d230c9dd31be5",
+   "structure": "established"
+  }
+ },
+ "timestamp_policy": {
+  "policy_id": "freetsa-1.2.3.4.1",
+  "version": "1"
+ }
+}

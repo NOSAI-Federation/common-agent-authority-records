@@ -8,7 +8,9 @@ Different systems hold different evidence about an agent's authority. A customer
 
 The first binding, `agent-authority-record/jcs-ed25519/0.1`, covers five kinds of revocation assertion: request, declaration, acknowledgement, application report and notification. It separates what a record claims, who can be attributed as its issuer, by when the signed artifact can be shown to have existed, and how it relates to other records. None of these results establishes that a revocation was enforced or that the underlying event happened.
 
-This is a research candidate for outside review, written by Tymofii Pidlisnyi with AI assistance. It is published in the author's own GitHub account while the NOSAI Federation considers hosting it ([NOSAI-Federation discussion #12](https://github.com/orgs/NOSAI-Federation/discussions/12)). If the federation agrees, this repository moves to its organization. It is not a decision of the federation, an adopted specification of the Agent Authority Conformance lab, a standard or a production verifier. The binding identifier above is signed inside every record, so it keeps its name.
+This research candidate was written by Tymofii Pidlisnyi with AI assistance. It is hosted by the NOSAI Federation following the public review recorded in [discussion #12](https://github.com/orgs/NOSAI-Federation/discussions/12).
+
+Hosting does not constitute technical endorsement or adoption by the federation. This candidate is not an adopted specification of the Agent Authority Conformance Lab, a standard or a production verifier. The binding identifier remains unchanged because it forms part of the signed record.
 
 ## The release
 

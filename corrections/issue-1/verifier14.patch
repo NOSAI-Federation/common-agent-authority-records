@@ -1,0 +1,5 @@
+--- a/release/aar-0.1-release/exp/s1/verifier14.py
++++ b/release/aar-0.1-release/exp/s1/verifier14.py
+@@ -59,1 +59,1 @@
+-    if not isinstance(entry, dict) or set(entry) != {'type', 'proof'} or not isinstance(entry['type'], str) or not entry['type'] \
++    if not isinstance(entry, dict) or set(entry) != {'type', 'proof'} or not isinstance(entry['type'], str) \

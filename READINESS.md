@@ -10,7 +10,7 @@ Release r16, SHA-256 83485364047218fe23cd5fbd73251058f0983136052adf9101be832ea4e
 | reproduction of the exact release | done on macOS by A11 | evidence A11/ |
 | separately written verifiers | two, both AI model sessions coordinated by the author and isolated by instruction, not by an enforced clean room. Differences classified | evidence DISPOSITION.md sections 1 and 3 |
 | reference limits | stated | CAPABILITY.md in the release |
-| corrections since the freeze | listed, none changes a rule or a result | ERRATA.md |
+| Corrections since the freeze | Documented. None changes the specification or existing corpus expectations. E13 corrects a reference verifier discrepancy demonstrated outside the frozen corpus. | `ERRATA.md`, `corrections/issue-1/` |
 | public evidence and reproducible comparisons | results, comparisons, capability statements, the macOS review report | caar-0.1-evidence-r14o-public.zip |
 | evidence kept internal | session logs, launch scripts, the opaque identifier map, the Go verifier's executable (hash published) | author's record, unchanged |
 | confirmation by another organization | not established. This release asks for it | |
